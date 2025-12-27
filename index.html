@@ -1,13 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sphare Codex</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-    <h1>htis is thtl </h1>
-</body>
-<script src="assets/js/script.js"></script>
+    <link rel="icon" type="image/x-icon" href="images/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a" /* Main Background */,
+                darker: "#020617" /* Sidebar/Nav Background */,
+                card: "#1e293b" /* Card Background */,
+                cyan: "#00d2ff" /* Brand Cyan */,
+                blue: "#3a7bd5" /* Brand Blue */,
+                text: "#cbd5e1" /* Light Text */,
+                border: "#334155" /* Border Color */,
+              },
+            },
+            fontFamily: {
+              sans: ["Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body
+    class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden"
+  >
+    <nav
+      class="h-16 bg-sphare-darker border-b border-sphare-border flex items-center justify-between px-6 z-50 shrink-0"
+    >
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="flex items-center">
+          <img src="images/logo.png" alt="Sphare Codex" class="h-8 w-auto" />
+        </a>
+      </div>
+
+      <div class="hidden md:flex flex-1 max-w-md ml-12">
+        <div class="relative w-full">
+          <span
+            class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-500"
+          >
+            <i class="fa-solid fa-search"></i>
+          </span>
+          <input
+            type="text"
+            class="w-full bg-slate-800 text-sm rounded-md pl-10 pr-4 py-2 border border-transparent focus:border-sphare-cyan focus:ring-1 focus:ring-sphare-cyan focus:outline-none transition-all placeholder-gray-500"
+            placeholder="Search documentation..."
+          />
+        </div>
+      </div>
+    </nav>
+
+    <div class="flex flex-1 overflow-hidden">
+      <aside
+        class="w-64 bg-sphare-darker border-r border-sphare-border flex flex-col overflow-y-auto shrink-0 hidden md:flex"
+      >
+        <ul class="flex flex-col py-4">
+          <li
+            class="px-6 py-2 text-xs font-bold text-slate-500 uppercase tracking-wider"
+          >
+            Main
+          </li>
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-3 px-6 py-3 text-sphare-cyan bg-slate-800/50 border-r-2 border-sphare-cyan"
+            >
+              <i class="fa-solid fa-house w-5 text-center"></i> Dashboard
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-3 px-6 py-3 hover:text-sphare-cyan hover:bg-slate-800/30 transition-all border-r-2 border-transparent"
+            >
+              <i class="fa-solid fa-book w-5 text-center"></i> Documentation
+            </a>
+          </li>
+
+          <li
+            class="px-6 py-2 mt-4 text-xs font-bold text-slate-500 uppercase tracking-wider"
+          >
+            Projects
+          </li>
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-3 px-6 py-3 hover:text-sphare-cyan hover:bg-slate-800/30 transition-all border-r-2 border-transparent"
+            >
+              <i class="fa-solid fa-rocket w-5 text-center"></i> Orbit Language
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-3 px-6 py-3 hover:text-sphare-cyan hover:bg-slate-800/30 transition-all border-r-2 border-transparent"
+            >
+              <i class="fa-solid fa-envelope w-5 text-center"></i> Smail Server
+            </a>
+          </li>
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-3 px-6 py-3 hover:text-sphare-cyan hover:bg-slate-800/30 transition-all border-r-2 border-transparent"
+            >
+              <i class="fa-solid fa-cloud w-5 text-center"></i> Sphare Air
+            </a>
+          </li>
+
+          <li
+            class="px-6 py-2 mt-4 text-xs font-bold text-slate-500 uppercase tracking-wider"
+          >
+            Settings
+          </li>
+          <li>
+            <a
+              href="#"
+              class="flex items-center gap-3 px-6 py-3 hover:text-sphare-cyan hover:bg-slate-800/30 transition-all border-r-2 border-transparent"
+            >
+              <i class="fa-solid fa-gear w-5 text-center"></i> Configuration
+            </a>
+          </li>
+        </ul>
+      </aside>
+
+      <main class="flex-1 overflow-y-auto p-8 relative">
+        <header class="mb-8">
+          <h1 class="text-3xl font-bold text-white mb-2">
+            Welcome to Sphare Codex
+          </h1>
+          <p class="text-slate-400">
+            Official Research Lab Documentation & Project Hub
+          </p>
+        </header>
+
+        <section
+          class="bg-sphare-card border border-sphare-border rounded-lg p-6 shadow-lg mb-6 hover:border-sphare-cyan/50 transition-colors"
+        >
+          <h2 class="text-xl font-semibold text-sphare-cyan mb-3">
+            Introduction
+          </h2>
+          <p class="leading-relaxed text-slate-300">
+            This is the central hub for all Sphare Corporation projects. Here
+            you can find detailed documentation for
+            <span class="text-white font-medium">Orbit Language</span>,
+            <span class="text-white font-medium">Smail Server</span>, and more.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
 </html>
