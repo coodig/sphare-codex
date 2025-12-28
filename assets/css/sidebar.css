@@ -1,0 +1,30 @@
+.tree-folder {
+    cursor: pointer;
+    user-select: none;
+}
+
+.tree-folder:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tree-children {
+    margin-left: 1rem;
+    display: none;
+}
+
+.tree-children.open {
+    display: block;
+}
+
+.tree-file {
+    cursor: pointer;
+}
+
+.tree-file:hover {
+    color: #00d2ff;
+}
+
+.tree-active {
+    color: #00d2ff;
+    font-weight: 500;
+}

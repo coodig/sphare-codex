@@ -2,7 +2,7 @@
     {
         "title": "README.md",
         "type": "file",
-        "path": "../sphare-research-lab/README.md"
+        "path": "sphare-research-lab/README.md"
     },
     {
         "title": "compiler",
@@ -11,14 +11,14 @@
             {
                 "title": "roadmap.md",
                 "type": "file",
-                "path": "../sphare-research-lab/compiler/roadmap.md"
+                "path": "sphare-research-lab/compiler/roadmap.md"
             }
         ]
     },
     {
         "title": "index.html",
         "type": "file",
-        "path": "../sphare-research-lab/index.html"
+        "path": "sphare-research-lab/index.html"
     },
     {
         "title": "orbit",
@@ -31,7 +31,7 @@
                     {
                         "title": "keywords.md",
                         "type": "file",
-                        "path": "../sphare-research-lab/orbit/docs/keywords.md"
+                        "path": "sphare-research-lab/orbit/docs/keywords.md"
                     }
                 ]
             },
@@ -42,7 +42,7 @@
                     {
                         "title": "features.md",
                         "type": "file",
-                        "path": "../sphare-research-lab/orbit/features/features.md"
+                        "path": "sphare-research-lab/orbit/features/features.md"
                     }
                 ]
             },
@@ -53,7 +53,7 @@
                     {
                         "title": "AST.md",
                         "type": "file",
-                        "path": "../sphare-research-lab/orbit/include/AST.md"
+                        "path": "sphare-research-lab/orbit/include/AST.md"
                     }
                 ]
             },
@@ -64,14 +64,14 @@
                     {
                         "title": "30.md",
                         "type": "file",
-                        "path": "../sphare-research-lab/orbit/new-searches/30.md"
+                        "path": "sphare-research-lab/orbit/new-searches/30.md"
                     }
                 ]
             },
             {
                 "title": "roadmap.md",
                 "type": "file",
-                "path": "../sphare-research-lab/orbit/roadmap.md"
+                "path": "sphare-research-lab/orbit/roadmap.md"
             },
             {
                 "title": "version",
@@ -88,7 +88,7 @@
                                     {
                                         "title": "v0.2.md",
                                         "type": "file",
-                                        "path": "../sphare-research-lab/orbit/version/v-0/v0.2/v0.2.md"
+                                        "path": "sphare-research-lab/orbit/version/v-0/v0.2/v0.2.md"
                                     }
                                 ]
                             },
@@ -99,7 +99,7 @@
                                     {
                                         "title": "v0.3.md",
                                         "type": "file",
-                                        "path": "../sphare-research-lab/orbit/version/v-0/v0.3/v0.3.md"
+                                        "path": "sphare-research-lab/orbit/version/v-0/v0.3/v0.3.md"
                                     }
                                 ]
                             }
@@ -120,7 +120,7 @@
                     {
                         "title": "index.html",
                         "type": "file",
-                        "path": "../sphare-research-lab/smail/documentation/index.html"
+                        "path": "sphare-research-lab/smail/documentation/index.html"
                     }
                 ]
             },
@@ -131,14 +131,14 @@
                     {
                         "title": "server.md",
                         "type": "file",
-                        "path": "../sphare-research-lab/smail/notes/server.md"
+                        "path": "sphare-research-lab/smail/notes/server.md"
                     }
                 ]
             },
             {
                 "title": "roadmap.md",
                 "type": "file",
-                "path": "../sphare-research-lab/smail/roadmap.md"
+                "path": "sphare-research-lab/smail/roadmap.md"
             }
         ]
     },
@@ -149,12 +149,12 @@
             {
                 "title": "_sidebar.md",
                 "type": "file",
-                "path": "../sphare-research-lab/spha/_sidebar.md"
+                "path": "sphare-research-lab/spha/_sidebar.md"
             },
             {
                 "title": "index2.html",
                 "type": "file",
-                "path": "../sphare-research-lab/spha/index2.html"
+                "path": "sphare-research-lab/spha/index2.html"
             }
         ]
     },
@@ -165,12 +165,12 @@
             {
                 "title": "problem.md",
                 "type": "file",
-                "path": "../sphare-research-lab/sphare-air/problem.md"
+                "path": "sphare-research-lab/sphare-air/problem.md"
             },
             {
                 "title": "roadmap.md",
                 "type": "file",
-                "path": "../sphare-research-lab/sphare-air/roadmap.md"
+                "path": "sphare-research-lab/sphare-air/roadmap.md"
             },
             {
                 "title": "v-0",
@@ -183,7 +183,7 @@
                             {
                                 "title": "readme.md",
                                 "type": "file",
-                                "path": "../sphare-research-lab/sphare-air/v-0/v0.2/readme.md"
+                                "path": "sphare-research-lab/sphare-air/v-0/v0.2/readme.md"
                             }
                         ]
                     }
@@ -198,7 +198,7 @@
             {
                 "title": "Roadmap.md",
                 "type": "file",
-                "path": "../sphare-research-lab/sphare-connect/Roadmap.md"
+                "path": "sphare-research-lab/sphare-connect/Roadmap.md"
             }
         ]
     }

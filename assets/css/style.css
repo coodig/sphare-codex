@@ -158,3 +158,71 @@ body {
     font-size: 14px;
     color: #64748b;
 }
+
+/* .tree-menu, .tree-menu ul{
+    list-style-type: none;
+    padding-left: 50px;
+} */
+
+/* .folder-name{
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+} */
+
+
+/* Sidebar Tree Menu Styles */
+.tree-menu {
+    list-style-type: none;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.tree-menu ul {
+    list-style-type: none;
+    padding-left: 20px; /* Thoda indentation child folders ke liye */
+    border-left: 1px solid #334155; /* Guidance line */
+    margin-left: 10px;
+    display: block; /* Hamesha dikhana chahiye */
+}
+
+/* Folder Style */
+.folder-item {
+    margin-top: 5px;
+}
+
+.folder-title {
+    color: #ffd700; /* Gold color for folders */
+    font-weight: bold;
+    padding: 5px 10px;
+    cursor: default;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* File Style */
+.file-item {
+    margin-top: 2px;
+}
+
+.file-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #cbd5e1; /* Light text */
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.file-link:hover {
+    background-color: rgba(0, 210, 255, 0.1);
+    color: #00d2ff; /* Cyan on hover */
+}
+
+a{
+    text-decoration: dashed;
+}
