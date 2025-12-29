@@ -16,6 +16,11 @@
         ]
     },
     {
+        "title": "explore.md",
+        "type": "file",
+        "path": "sphare-research-lab/explore.md"
+    },
+    {
         "title": "index.html",
         "type": "file",
         "path": "sphare-research-lab/index.html"

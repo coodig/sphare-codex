@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Sphare Codex</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/sidebar.css" />
+    <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a" /* Main Background */,
+                darker: "#020617" /* Sidebar/Nav Background */,
+                card: "#1e293b" /* Card Background */,
+                cyan: "#00d2ff" /* Brand Cyan */,
+                blue: "#3a7bd5" /* Brand Blue */,
+                text: "#cbd5e1" /* Light Text */,
+                border: "#334155" /* Border Color */,
+              },
+            },
+            fontFamily: {
+              sans: ["Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="width-full">
+    <div class="max-w-4xl mx-auto">
+      <div class="mb-10">
+        <div id="navbar"></div>
+        <h1 class="text-3xl font-bold text-white mb-2">Get in Touch</h1>
+        <p class="text-slate-400">
+          Have questions about Sphare Air or want to contribute? Reach out to
+          the lab.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+        <div class="space-y-4">
+          <div class="bg-[#1e293b] p-5 rounded-lg border border-[#334155]">
+            <h3
+              class="text-[#00d2ff] font-bold text-sm uppercase tracking-wide mb-4"
+            >
+              Contact Info
+            </h3>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-envelope mt-1 text-slate-400"></i>
+                <div>
+                  <p class="text-xs text-slate-500">Email</p>
+                  <p class="text-slate-300 text-sm">contact@sphare.lab</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot mt-1 text-slate-400"></i>
+                <div>
+                  <p class="text-xs text-slate-500">Location</p>
+                  <p class="text-slate-300 text-sm">Kanpur, India</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-code-branch mt-1 text-slate-400"></i>
+                <div>
+                  <p class="text-xs text-slate-500">Version</p>
+                  <p class="text-slate-300 text-sm">Codex v1.0.2</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <form
+            class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 md:p-8 space-y-6"
+          >
+            <div class="grid md:grid-cols-2 gap-6">
+              <div class="space-y-2">
+                <label class="text-sm font-medium text-slate-300">Name</label>
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  class="w-full bg-[#1e293b] border border-[#334155] rounded-lg px-4 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all"
+                />
+              </div>
+              <div class="space-y-2">
+                <label class="text-sm font-medium text-slate-300">Email</label>
+                <input
+                  type="email"
+                  placeholder="dev@example.com"
+                  class="w-full bg-[#1e293b] border border-[#334155] rounded-lg px-4 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all"
+                />
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-sm font-medium text-slate-300">Subject</label>
+              <select
+                class="w-full bg-[#1e293b] border border-[#334155] rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-[#00d2ff] transition-all"
+              >
+                <option>General Inquiry</option>
+                <option>Sphare Air Support</option>
+                <option>Collaboration</option>
+                <option>Report a Bug</option>
+              </select>
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-sm font-medium text-slate-300">Message</label>
+              <textarea
+                rows="4"
+                placeholder="Type your message here..."
+                class="w-full bg-[#1e293b] border border-[#334155] rounded-lg px-4 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all resize-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="button"
+              class="bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold py-3 px-6 rounded-lg w-full transition-colors duration-300 flex items-center justify-center gap-2"
+            >
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="../assets/js/script.js"></script>
+
+</html>

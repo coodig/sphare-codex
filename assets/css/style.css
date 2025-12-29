@@ -81,49 +81,6 @@ body {
     height: calc(100vh - 60px);
 }
 
-.sidebar {
-    width: 250px;
-    background-color: var(--sidebar-bg);
-    border-right: 1px solid var(--border-color);
-    padding: 20px 0;
-    overflow-y: auto;
-    flex-shrink: 0;
-}
-
-.sidebar ul {
-    list-style: none;
-}
-
-.sidebar .menu-title {
-    color: #64748b;
-    font-size: 12px;
-    text-transform: uppercase;
-    font-weight: bold;
-    padding: 10px 20px 5px;
-    letter-spacing: 1px;
-}
-
-.sidebar a {
-    display: block;
-    padding: 10px 20px;
-    color: var(--text-main);
-    text-decoration: none;
-    font-size: 15px;
-    border-left: 3px solid transparent;
-    transition: 0.2s;
-}
-
-.sidebar a:hover,
-.sidebar a.active {
-    background-color: rgba(0, 210, 255, 0.05);
-    color: var(--cyan);
-    border-left: 3px solid var(--cyan);
-}
-
-.sidebar i {
-    width: 20px;
-    margin-right: 10px;
-}
 
 .content {
     flex-grow: 1;
@@ -159,19 +116,6 @@ body {
     color: #64748b;
 }
 
-/* .tree-menu, .tree-menu ul{
-    list-style-type: none;
-    padding-left: 50px;
-} */
-
-/* .folder-name{
-    color: white;
-    cursor: pointer;
-    font-weight: bold;
-} */
-
-
-/* Sidebar Tree Menu Styles */
 .tree-menu {
     list-style-type: none;
     padding-left: 20px;
@@ -183,16 +127,14 @@ body {
     padding-left: 20px; /* Thoda indentation child folders ke liye */
     border-left: 1px solid #334155; /* Guidance line */
     margin-left: 10px;
-    display: block; /* Hamesha dikhana chahiye */
+    display: block; 
 }
 
-/* Folder Style */
 .folder-item {
     margin-top: 5px;
 }
 
 .folder-title {
-    color: #ffd700; /* Gold color for folders */
     font-weight: bold;
     padding: 5px 10px;
     cursor: default;
@@ -201,7 +143,6 @@ body {
     gap: 8px;
 }
 
-/* File Style */
 .file-item {
     margin-top: 2px;
 }
@@ -215,12 +156,11 @@ body {
     padding: 6px 10px;
     border-radius: 4px;
     font-size: 0.9rem;
-    transition: background 0.2s;
 }
 
 .file-link:hover {
     background-color: rgba(0, 210, 255, 0.1);
-    color: #00d2ff; /* Cyan on hover */
+    color: #00d2ff;
 }
 
 a{

@@ -14,20 +14,11 @@
       rel="stylesheet"
     />
 
-    <!-- <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.2.0/github-markdown-dark.min.css"
-    /> -->
-
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <!-- <link
-      rel="stylesheet"
-      href="//cdn.jsdelivr.net/npm/docsify/lib/themes/dark.css"
-    /> -->
 
     <script>
       tailwind.config = {
@@ -56,115 +47,584 @@
   <body
     class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden"
   >
-    <!-- <nav
-      class="h-16 bg-sphare-darker border-b border-sphare-border flex items-center justify-between px-6 z-50 shrink-0"
-    >
-      <div class="flex items-center gap-4">
-        <a href="index.html" class="flex items-center">
-          <img src="images/logo.png" alt="Sphare Codex" class="h-8 w-auto" />
-        </a>
-      </div>
-
-      <div class="hidden md:flex flex-1 max-w-md ml-12">
-        <div class="relative w-full">
-          <span
-            class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-500"
-          >
-            <i class="fa-solid fa-search"></i>
-          </span>
-          <input
-            type="text"
-            class="w-full bg-slate-800 text-sm rounded-md pl-10 pr-4 py-2 border border-transparent focus:border-sphare-cyan focus:ring-1 focus:ring-sphare-cyan focus:outline-none transition-all placeholder-gray-500"
-            placeholder="Search documentation..."
-          />
-        </div>
-      </div>
-    </nav> -->
-
     <div id="navbar"></div>
     <div class="flex flex-1 overflow-hidden">
-      <!-- <div class="sidebar-menu" id="sidebar-menu"></div> -->
-      <!-- <aside
-        class="w-64 bg-sphare-darker border-r border-sphare-border flex flex-col overflow-y-auto shrink-0 hidden md:flex"
+      <!-- <div id="sidebar" class="h-screen"></div> -->
+      <!-- <main class="flex-1 overflow-y-auto p-12 relative"> -->
+      <main
+        class="flex-1 overflow-y-auto relative px-6 py-8 sm:px-8 sm:py-10 md:px-10 md:py-10 lg:px-12 lg:py-12 relative"
       >
-        <ul class="flex flex-col py-4">
-          <li
-            class="px-6 py-2 text-xs font-bold text-slate-500 uppercase tracking-wider"
-          >
-            Main
-          </li>
-          <li>
-            <a
-              href="#"
-              class="flex items-center gap-3 px-6 py-3 text-sphare-cyan bg-slate-800/50 border-r-2 border-sphare-cyan"
-            >
-              <i class="fa-solid fa-house w-5 text-center"></i> Dashboard
-            </a>
-          </li>
-        </ul>
-
-        <div class="mt-2">
+        <!-- <div id="content-viewer" class="markdown-body sphare-markdown"> -->
+        <div class="max-w-6xl mx-auto space-y-12 animate-fade-in pb-10">
           <div
-            class="px-6 py-2 text-xs font-bold text-slate-500 uppercase tracking-wider"
+            class="relative rounded-2xl bg-[#1e293b] border border-[#334155] overflow-hidden p-8 md:p-12 text-center shadow-2xl shadow-cyan-900/10"
           >
-            Explorer
+            <div
+              class="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-64 bg-[#00d2ff] opacity-10 blur-[100px] rounded-full pointer-events-none"
+            ></div>
+
+            <div class="relative z-10">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0f172a] border border-[#334155] text-[#00d2ff] text-xs font-bold uppercase tracking-wider mb-6"
+              >
+                <span
+                  class="w-2 h-2 rounded-full bg-[#00d2ff] animate-pulse"
+                ></span>
+                System Online
+              </div>
+
+              <h1
+                class="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight"
+              >
+                Welcome to
+                <span
+                  class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-600"
+                  >Sphare Codex</span
+                >
+              </h1>
+
+              <p
+                class="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed mb-8"
+              >
+                The official research documentation hub. Access architectural
+                blueprints, roadmaps, and development logs for the Sphare
+                Ecosystem.
+              </p>
+
+              <div class="flex flex-wrap justify-center gap-4">
+                <a
+                  href="sphare-research-lab/sphare-air/roadmap.md"
+                  class="bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold py-3 px-8 rounded-lg transition-all transform hover:scale-105 shadow-lg shadow-cyan-500/20 flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-rocket"></i> Launch Roadmap
+                </a>
+                <a
+                  href="explore.html"
+                  class="bg-[#0f172a] hover:bg-[#1e293b] text-slate-300 border border-[#334155] hover:border-[#00d2ff] font-medium py-3 px-8 rounded-lg transition-all flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-flask"></i> Explore Lab
+                </a>
+              </div>
+            </div>
           </div>
 
-          <div id="sidebar-menu" class="text-sm text-slate-300 mt-2">
-            <p class="px-6 py-1 text-xs text-gray-600">Loading projects...</p>
-          </div>
-        </div>
-
-        <ul class="flex flex-col py-4 mt-auto">
-          <li
-            class="px-6 py-2 text-xs font-bold text-slate-500 uppercase tracking-wider"
-          >
-            System
-          </li>
-          <li>
-            <a
-              href="#"
-              class="flex items-center gap-3 px-6 py-3 hover:text-sphare-cyan hover:bg-slate-800/30 transition-all border-r-2 border-transparent"
+          <div>
+            <h2
+              class="text-xl font-bold text-white mb-6 border-l-4 border-[#00d2ff] pl-3"
             >
-              <i class="fa-solid fa-gear w-5 text-center"></i> Settings
-            </a>
-          </li>
-        </ul>
-      </aside> -->
-
-      <div id="sidebar"></div>
-      <main class="flex-1 overflow-y-auto p-8 relative">
-        <!-- <header class="mb-8">
-          <h1 class="text-3xl font-bold text-white mb-2">
-            Welcome to Sphare Codex
-          </h1>
-          <p class="text-slate-400">
-            Official Research Lab Documentation & Project Hub
-          </p>
-        </header> -->
-        <div id="content-viewer" class="markdown-body sphare-markdown">
-          <!-- <div
-          id="content-viewer"
-          class="markdown-body prose prose-invert max-w-none prose-headings prose-a:text-blue-400 prose-table:border prose-th:border prose-td:border prose-th:p-2 prose-td:p-2"
-        >  -->
-          <!-- <section
-            class="bg-sphare-card border border-sphare-border rounded-lg p-6 shadow-lg mb-6 hover:border-sphare-cyan/50 transition-colors"
-          >
-            <h2 class="text-xl font-semibold text-sphare-cyan mb-3">
-              Introduction
+              Active Protocols
             </h2>
-            <p class="leading-relaxed text-slate-300">
-              This is the central hub for all Sphare Corporation projects. Here
-              you can find detailed documentation for
+            <div class="grid md:grid-cols-3 gap-6">
+              <a
+                href="sphare-research-lab/sphare-air/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-hand text-6xl text-[#00d2ff]"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-[#00d2ff]"
+                  >
+                    <i class="fa-solid fa-camera text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-[#00d2ff] transition-colors"
+                  >
+                    Sphare Air
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Touchless gesture control system using Computer Vision. "No
+                    sensors, just a camera."
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-[#00d2ff] font-medium"
+                  >
+                    <span>View Progress</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/orbit/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-globe text-6xl text-purple-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-400"
+                  >
+                    <i class="fa-solid fa-code text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors"
+                  >
+                    Orbit Lang
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    A custom programming language built for the ecosystem.
+                    Features English & Hindi keywords.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-purple-400 font-medium"
+                  >
+                    <span>Read Docs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/smail/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-server text-6xl text-green-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-400"
+                  >
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors"
+                  >
+                    Smail Server
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Communication infrastructure and backend server protocols
+                    for Sphare Connect.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-green-400 font-medium"
+                  >
+                    <span>Check Specs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h2
+              class="text-xl font-bold text-white mb-6 border-l-4 border-[#00d2ff] pl-3"
+            >
+              Active Protocols
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+              <a
+                href="sphare-research-lab/sphare-air/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-hand text-6xl text-[#00d2ff]"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-[#00d2ff]"
+                  >
+                    <i class="fa-solid fa-camera text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-[#00d2ff] transition-colors"
+                  >
+                    Sphare Air
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Touchless gesture control system using Computer Vision. "No
+                    sensors, just a camera."
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-[#00d2ff] font-medium"
+                  >
+                    <span>View Progress</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/orbit/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-globe text-6xl text-purple-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-400"
+                  >
+                    <i class="fa-solid fa-code text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors"
+                  >
+                    Orbit Lang
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    A custom programming language built for the ecosystem.
+                    Features English & Hindi keywords.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-purple-400 font-medium"
+                  >
+                    <span>Read Docs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/smail/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-server text-6xl text-green-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-400"
+                  >
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors"
+                  >
+                    Smail Server
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Communication infrastructure and backend server protocols
+                    for Sphare Connect.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-green-400 font-medium"
+                  >
+                    <span>Check Specs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h2
+              class="text-xl font-bold text-white mb-6 border-l-4 border-[#00d2ff] pl-3"
+            >
+              Active Protocols
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+              <a
+                href="sphare-research-lab/sphare-air/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-hand text-6xl text-[#00d2ff]"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-[#00d2ff]"
+                  >
+                    <i class="fa-solid fa-camera text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-[#00d2ff] transition-colors"
+                  >
+                    Sphare Air
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Touchless gesture control system using Computer Vision. "No
+                    sensors, just a camera."
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-[#00d2ff] font-medium"
+                  >
+                    <span>View Progress</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/orbit/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-globe text-6xl text-purple-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-400"
+                  >
+                    <i class="fa-solid fa-code text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors"
+                  >
+                    Orbit Lang
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    A custom programming language built for the ecosystem.
+                    Features English & Hindi keywords.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-purple-400 font-medium"
+                  >
+                    <span>Read Docs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/smail/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-server text-6xl text-green-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-400"
+                  >
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors"
+                  >
+                    Smail Server
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Communication infrastructure and backend server protocols
+                    for Sphare Connect.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-green-400 font-medium"
+                  >
+                    <span>Check Specs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h2
+              class="text-xl font-bold text-white mb-6 border-l-4 border-[#00d2ff] pl-3"
+            >
+              Active Protocols
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+              <a
+                href="sphare-research-lab/sphare-air/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-hand text-6xl text-[#00d2ff]"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-[#00d2ff]"
+                  >
+                    <i class="fa-solid fa-camera text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-[#00d2ff] transition-colors"
+                  >
+                    Sphare Air
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Touchless gesture control system using Computer Vision. "No
+                    sensors, just a camera."
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-[#00d2ff] font-medium"
+                  >
+                    <span>View Progress</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/orbit/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-globe text-6xl text-purple-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-400"
+                  >
+                    <i class="fa-solid fa-code text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors"
+                  >
+                    Orbit Lang
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    A custom programming language built for the ecosystem.
+                    Features English & Hindi keywords.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-purple-400 font-medium"
+                  >
+                    <span>Read Docs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                href="sphare-research-lab/smail/roadmap.md"
+                class="group block h-full"
+              >
+                <div
+                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
+                  >
+                    <i class="fa-solid fa-server text-6xl text-green-400"></i>
+                  </div>
+                  <div
+                    class="w-12 h-12 bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-400"
+                  >
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors"
+                  >
+                    Smail Server
+                  </h3>
+                  <p class="text-sm text-slate-400">
+                    Communication infrastructure and backend server protocols
+                    for Sphare Connect.
+                  </p>
+                  <div
+                    class="mt-4 flex items-center text-xs text-green-400 font-medium"
+                  >
+                    <span>Check Specs</span>
+                    <i
+                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="border-t border-[#334155] pt-8">
+            <p
+              class="text-center text-xs font-bold text-slate-500 uppercase tracking-widest mb-6"
+            >
+              Powered by Technology
             </p>
-          </section> 
+            <div
+              class="flex flex-wrap justify-center gap-8 opacity-50 grayscale hover:grayscale-0 transition-all duration-500"
+            >
+              <div
+                class="flex items-center gap-2 text-slate-300 hover:text-[#00599C]"
+              >
+                <i class="fa-solid fa-microchip text-2xl"></i>
+                <span class="font-bold">C++</span>
+              </div>
+              <div
+                class="flex items-center gap-2 text-slate-300 hover:text-[#FFD43B]"
+              >
+                <i class="fa-brands fa-python text-2xl"></i>
+                <span class="font-bold">Python</span>
+              </div>
+              <div
+                class="flex items-center gap-2 text-slate-300 hover:text-green-500"
+              >
+                <i class="fa-solid fa-eye text-2xl"></i>
+                <span class="font-bold">OpenCV</span>
+              </div>
+              <div
+                class="flex items-center gap-2 text-slate-300 hover:text-orange-500"
+              >
+                <i class="fa-brands fa-html5 text-2xl"></i>
+                <span class="font-bold">HTML5</span>
+              </div>
+            </div>
+          </div>
         </div>
-          -->
         <div id="footer"></div>
       </main>
     </div>
 
     <script src="assets/js/script.js"></script>
-    <!-- <script src="assets/js/components.js"></script> -->
   </body>
 </html>

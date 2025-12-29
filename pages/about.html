@@ -1,0 +1,58 @@
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sphare Codex</title>
+    <link rel="icon" type="image/x-icon" href="../images/logo.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/sidebar.css" />
+    <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a" /* Main Background */,
+                darker: "#020617" /* Sidebar/Nav Background */,
+                card: "#1e293b" /* Card Background */,
+                cyan: "#00d2ff" /* Brand Cyan */,
+                blue: "#3a7bd5" /* Brand Blue */,
+                text: "#cbd5e1" /* Light Text */,
+                border: "#334155" /* Border Color */,
+              },
+            },
+            fontFamily: {
+              sans: ["Roboto", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body
+    class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden"
+  >
+    <div id="navbar"></div>
+    <div class="flex flex-1 overflow-hidden">
+        <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem ad, placeat fugiat mollitia modi nulla exercitationem accusamus dolores consequatur assumenda reiciendis debitis. Repellendus, nostrum. Assumenda dolorum tempore iste beatae aliquid.
+
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam voluptates autem porro reprehenderit quaerat, dicta iure libero sunt facilis. Accusamus veniam necessitatibus corporis quas totam reprehenderit ipsam at vero culpa.
+        </h2>
+        </div>
+
+    <script src="../assets/js/script.js"></script>
+  </body>
+</html>
