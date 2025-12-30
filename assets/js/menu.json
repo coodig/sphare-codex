@@ -21,6 +21,11 @@
         "path": "sphare-research-lab/explore.md"
     },
     {
+        "title": "future.md",
+        "type": "file",
+        "path": "sphare-research-lab/future.md"
+    },
+    {
         "title": "index.html",
         "type": "file",
         "path": "sphare-research-lab/index.html"
@@ -113,6 +118,11 @@
                 ]
             }
         ]
+    },
+    {
+        "title": "orbit.md",
+        "type": "file",
+        "path": "sphare-research-lab/orbit.md"
     },
     {
         "title": "smail",

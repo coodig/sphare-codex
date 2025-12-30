@@ -1,5 +1,10 @@
+::selection{
+    color: #cbd5e1;
+    background-color: rgb(7, 141, 103);
+}
+
 :root {
-    --bg-dark: #0f172a;
+    --bg-dark: #0f172a27;
     --sidebar-bg: #0b1120;
     --cyan: #00d2ff;
     --blue: #3a7bd5;

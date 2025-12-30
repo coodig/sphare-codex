@@ -28,12 +28,13 @@
 }
 
 .sphare-markdown h2 {
+    color: #0192B5;
     font-size: 1.8rem;
 }
 
 .sphare-markdown h3 {
     font-size: 1.4rem;
-    color: #38bdf8;
+    color: #339fce;
 }
 
 
@@ -48,21 +49,23 @@
 }
 
 .sphare-markdown ul li {
-    list-style-type: disc;
+    /* list-style-type: disc; */
+    list-style-type: decimal;
     margin-bottom: 0.5rem;
     marker: #00d2ff;
 }
 
 
 .sphare-markdown a {
-    color: #00d2ff;
+    color: #00ff95;
     text-decoration: none;
-    border-bottom: 1px dashed #00d2ff;
+    border-bottom: 1px dotted #00ff95;
     transition: all 0.2s;
 }
 
 .sphare-markdown a:hover {
     background: rgba(0, 210, 255, 0.1);
+    font-weight: 600;
 }
 
 
@@ -80,7 +83,7 @@
 
 .sphare-markdown th {
     background-color: #0b1120;
-    color: #00d2ff;
+    color: #08a2c4;
     font-weight: 600;
     text-align: left;
     padding: 1rem;
@@ -114,6 +117,7 @@
 .sphare-markdown code {
     font-family: 'Consolas', 'Monaco', monospace;
     color: #fbbf24;
+    font-weight: 700;
 }
 
 .sphare-markdown p code {
