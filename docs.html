@@ -3,21 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sphare Codex</title>
+    <title>Documentation - Sphare Codex</title>
+    
     <link rel="icon" type="image/x-icon" href="../images/logo.png" />
+    
     <script src="https://cdn.tailwindcss.com"></script>
+    
     <link rel="stylesheet" href="../assets/css/style.css" />
     <link rel="stylesheet" href="../assets/css/sidebar.css" />
     <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
     <script>
@@ -26,38 +23,48 @@
           extend: {
             colors: {
               sphare: {
-                dark: "#0f172a" /* Main Background */,
-                darker: "#020617" /* Sidebar/Nav Background */,
-                card: "#1e293b" /* Card Background */,
-                cyan: "#00d2ff" /* Brand Cyan */,
-                blue: "#3a7bd5" /* Brand Blue */,
-                text: "#cbd5e1" /* Light Text */,
-                border: "#334155" /* Border Color */,
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
               },
             },
-            fontFamily: {
-              sans: ["Roboto", "sans-serif"],
-            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
           },
         },
       };
     </script>
+    
+    <style>
+        #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+        #sidebar:empty { width: 16rem; background-color: #020617; border-right: 1px solid #334155; }
+    </style>
   </head>
 
-  <body
-    class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden"
-  >
-    <div id="navbar"></div>
+  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
+    
+    <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+
     <div class="flex flex-1 overflow-hidden">
 
-      <div id="sidebar" class="h-screen"></div>
-      <main class="flex-1 overflow-y-auto p-8 relative">
+      <div id="sidebar"></div>
+
+      <main class="flex-1 overflow-y-auto relative">
         
-        <div id="content-viewer" class="markdown-body sphare-markdown">
-                <div id="footer"></div>
+        <div id="content-viewer" class="sphare-markdown p-8 min-h-[80vh]">
+            <div class="flex flex-col items-center justify-center h-64 text-slate-500">
+                <i class="fa-regular fa-file-code text-4xl mb-4 opacity-50"></i>
+                <p>Select a document from the sidebar to view.</p>
+            </div>
+        </div>
+
+        <div id="footer"></div>
+        
       </main>
     </div>
 
-    <script src="assets/js/script.js"></script>
+    <script>
+      // Ye batata hai ki hum 'pages' folder ke andar hain
+      window.rootPath = "../"; 
+    </script>
+    <script src="../assets/js/script.js"></script>
   </body>
 </html>

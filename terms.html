@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms & Protocols - Sphare Codex</title>
+    <link rel="icon" type="image/x-icon" href="../images/logo.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <!-- <link rel="stylesheet" href="../assets/css/sidebar.css" /> -->
+    <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+              },
+            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
+            animation: { 
+                'fade-in-up': 'fadeInUp 0.5s ease-out forwards',
+                'pulse-slow': 'pulse 3s infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      };
+    </script>
+    
+    <style>
+        #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+        
+        /* CRT Scanline Effect */
+        .scanline {
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1));
+            background-size: 100% 4px;
+            position: fixed;
+            pointer-events: none;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: 40;
+            opacity: 0.3;
+        }
+
+        /* Staggered Animation Delay for Cards */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+        .delay-500 { animation-delay: 500ms; }
+        
+        html { scroll-behavior: smooth; }
+    </style>
+  </head>
+
+  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
+    
+    <div class="scanline"></div>
+    <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+
+    <div class="flex flex-1 overflow-hidden">
+      
+      <!-- <div id="sidebar"></div> -->
+
+      <main class="flex-1 overflow-y-auto relative px-4 py-8 sm:px-8 sm:py-10 scroll-smooth">
+        
+        <div class="max-w-6xl mx-auto pb-10">
+            
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-[#334155] pb-6 animate-fade-in-up">
+                <div>
+                    <div class="flex items-center gap-2 mb-2">
+                        <i class="fa-solid fa-scale-balanced text-[#00d2ff]"></i>
+                        <span class="text-xs font-mono text-[#00d2ff] uppercase tracking-widest">Legal Interface</span>
+                    </div>
+                    <h1 class="text-4xl font-bold text-white tracking-tight">Terms & Protocols</h1>
+                    <p class="text-slate-400 mt-2 max-w-lg">
+                        Operational guidelines for accessing the Sphare Ecosystem. Compliance is mandatory for all connected nodes.
+                    </p>
+                </div>
+                <div class="mt-4 md:mt-0 text-right">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#00d2ff]/10 border border-[#00d2ff]/30 rounded text-[#00d2ff] text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-[#00d2ff] animate-pulse"></span>
+                        STATUS: BINDING
+                    </div>
+                    <p class="text-xs text-slate-500 mt-1 font-mono">LAUNCHED: 01-01-2026</p>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-4 gap-8">
+                
+                <div class="hidden lg:block lg:col-span-1">
+                    <div class="sticky top-6 space-y-1 animate-fade-in-up delay-100">
+                        <p class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-4 pl-3">Directory</p>
+                        
+                        <a href="#section-1" class="block px-4 py-2 text-sm text-slate-400 hover:text-white hover:bg-[#1e293b] border-l-2 border-transparent hover:border-[#00d2ff] transition-all rounded-r">01. Access</a>
+                        <a href="#section-2" class="block px-4 py-2 text-sm text-slate-400 hover:text-white hover:bg-[#1e293b] border-l-2 border-transparent hover:border-[#00d2ff] transition-all rounded-r">02. Intellectual Property</a>
+                        <a href="#section-3" class="block px-4 py-2 text-sm text-slate-400 hover:text-white hover:bg-[#1e293b] border-l-2 border-transparent hover:border-[#00d2ff] transition-all rounded-r">03. User Protocol</a>
+                        <a href="#section-5" class="block px-4 py-2 text-sm text-slate-400 hover:text-white hover:bg-[#1e293b] border-l-2 border-transparent hover:border-[#00d2ff] transition-all rounded-r">04. Liability</a>
+                        <a href="#section-8" class="block px-4 py-2 text-sm text-slate-400 hover:text-white hover:bg-[#1e293b] border-l-2 border-transparent hover:border-[#00d2ff] transition-all rounded-r">05. Jurisdiction</a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-3 space-y-6">
+                    
+                    <div id="section-1" class="bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff]/50 transition-all hover:-translate-y-1 animate-fade-in-up delay-200">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-[#0f172a] rounded-lg text-[#00d2ff] border border-[#334155]">
+                                <i class="fa-solid fa-id-card"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2 font-mono">USE OF CODEX</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    This Codex is designed to document the research, architectural blueprints, and source code of the Sphare Ecosystem.
+                                </p>
+                                <ul class="mt-3 space-y-2 text-sm text-slate-400">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-green-500 mt-1 text-xs"></i>
+                                        <span>Access granted for educational and research analysis.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-red-500 mt-1 text-xs"></i>
+                                        <span>Unauthorized mirroring or reverse-engineering of proprietary binaries is strictly prohibited.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="section-2" class="bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-xl hover:border-purple-500/50 transition-all hover:-translate-y-1 animate-fade-in-up delay-300">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-[#0f172a] rounded-lg text-purple-400 border border-[#334155]">
+                                <i class="fa-solid fa-fingerprint"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2 font-mono">INTELLECTUAL PROPERTY</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    All content, including <span class="text-purple-400 font-bold">Orbit syntax</span>, Sphare Air algorithms, blueprints, and branding, are the intellectual property of <span class="text-white">Sphare Corporation</span>.
+                                </p>
+                                <p class="text-xs text-slate-500 mt-2 italic">
+                                    *Exception: Third-party dependencies like OpenCV retain their respective licenses.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="section-3" class="bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-xl hover:border-red-500/50 transition-all hover:-translate-y-1 animate-fade-in-up delay-400">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-[#0f172a] rounded-lg text-red-400 border border-[#334155]">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2 font-mono">USER PROTOCOL & SECURITY</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                                    Any attempt to compromise the integrity of the lab's infrastructure will result in an immediate IP ban.
+                                </p>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                    <div class="bg-[#0b1120] p-3 rounded border border-red-900/30 text-xs text-red-200">
+                                        <i class="fa-solid fa-ban mr-1"></i> No Malicious Payloads
+                                    </div>
+                                    <div class="bg-[#0b1120] p-3 rounded border border-red-900/30 text-xs text-red-200">
+                                        <i class="fa-solid fa-ban mr-1"></i> No DDoS Attacks
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="section-5" class="bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-xl hover:border-yellow-500/50 transition-all hover:-translate-y-1 animate-fade-in-up delay-500">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-[#0f172a] rounded-lg text-yellow-500 border border-[#334155]">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2 font-mono">DISCLAIMER & LIABILITY</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    The blueprints provided here are for <strong>experimental research</strong>. While we strive for system stability, Sphare Research Lab does not guarantee that the code is free of bugs.
+                                </p>
+                                <p class="text-sm text-slate-300 mt-2">
+                                    Under no circumstances shall the Lead Researcher (Adarsh) be held liable for hardware malfunctions arising from the implementation of experimental code.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="section-8" class="bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-xl hover:border-green-500/50 transition-all hover:-translate-y-1 animate-fade-in-up delay-500">
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-[#0f172a] rounded-lg text-green-500 border border-[#334155]">
+                                <i class="fa-solid fa-gavel"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-2 font-mono">GOVERNING LAW</h3>
+                                <p class="text-sm text-slate-300 leading-relaxed">
+                                    These Terms shall be governed by and interpreted in accordance with the laws of <span class="text-[#00d2ff] font-bold">Uttar Pradesh, India (Lucknow Jurisdiction)</span>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- <div class="mt-8 p-6 bg-gradient-to-r from-[#0b1120] to-[#1e293b] border-l-4 border-[#00d2ff] rounded-r-xl animate-fade-in-up delay-500">
+                        <p class="text-sm text-slate-400 italic">
+                            "By continuing to access the Sphare Codex, you acknowledge that you have parsed, understood, and executed the agreement to these Terms."
+                        </p>
+                        <div class="mt-4 flex gap-4">
+                            <button onclick="window.location.href='../index.html'" class="px-4 py-2 bg-[#00d2ff] text-[#020617] text-xs font-bold rounded hover:bg-[#3a7bd5] transition-colors">
+                                I AGREE
+                            </button>
+                            <button onclick="window.close()" class="px-4 py-2 border border-[#334155] text-slate-400 text-xs font-bold rounded hover:text-white hover:border-white transition-colors">
+                                DECLINE
+                            </button>
+                        </div>
+                    </div> -->
+
+                </div>
+            </div>
+
+        </div>
+        <div id="footer"></div>
+      </main>
+    </div>
+
+    <script>
+      window.rootPath = "../"; 
+    </script>
+    <script src="../assets/js/script.js"></script>
+  </body>
+</html>

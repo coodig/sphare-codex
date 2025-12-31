@@ -1,8 +1,16 @@
-::selection{
-    color: #cbd5e1;
-    background-color: rgb(7, 141, 103);
+/* ::selection {
+    background-color: rgba(0, 210, 255, 0.25); 
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(0, 210, 255, 0.8);
+} */
+ /* Style.css */
+::selection {
+    background-color: #3a7bd5; /* Tumhara Brand Cyan */
+    /* color: #020617;            */
+    /* color: #3a7bd5;             */
+    color: #0b1120;            
+    text-shadow: none;         /* Glow hata diya, clean look ke liye */
 }
-
 :root {
     --bg-dark: #0f172a27;
     --sidebar-bg: #0b1120;

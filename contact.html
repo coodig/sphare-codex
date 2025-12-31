@@ -8,7 +8,6 @@
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="../assets/css/style.css" />
-    <!-- <link rel="stylesheet" href="../assets/css/sidebar.css" /> -->
     <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
@@ -46,9 +45,8 @@
             filter: grayscale(100%) invert(92%) contrast(83%);
             mix-blend-mode: luminosity;
         }
-        /* Navbar flicker fix */
+        /* Fix Layout Shift */
         #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
-        /* #sidebar:empty { width: 16rem; background-color: #020617; border-right: 1px solid #334155; } */
     </style>
   </head>
 
@@ -58,25 +56,25 @@
 
     <div class="flex flex-1 overflow-hidden">
       
-      <!-- <div id="sidebar" class="w-64 bg-[#020617] border-r border-[#334155] hidden md:flex flex-col h-full shrink-0"></div> -->
+      <!-- <div id="sidebar"></div> -->
 
-      <main class="flex-1 overflow-y-auto relative px-4 py-8 sm:px-8 sm:py-10">
+      <main class="flex-1 overflow-y-auto relative px-4 py-6 sm:px-8 sm:py-10">
         
-        <div class="fixed top-20 right-20 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"></div>
-        <div class="fixed bottom-10 left-40 w-72 h-72 bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none"></div>
+        <div class="hidden sm:block fixed top-20 right-20 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="hidden sm:block fixed bottom-10 left-40 w-72 h-72 bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none"></div>
 
         <div class="max-w-6xl mx-auto animate-fade-in relative z-10 pb-10">
             
-            <div class="mb-12 text-center md:text-left flex flex-col md:flex-row justify-between items-end gap-6 md:content-center">
+            <div class="mb-10 flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
                 <div>
                     <h1 class="text-3xl md:text-4xl font-bold text-white mb-2 tracking-tight">
                         Initialize <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500">Communication</span>
                     </h1>
-                    <p class="text-slate-400 max-w-lg">
+                    <p class="text-slate-400 max-w-lg text-sm md:text-base">
                         Connect with the research team. Report anomalies, request access, or propose collaborations.
                     </p>
                 </div>
-                <div class="flex items-center gap-3 bg-[#0b1120] border border-[#334155] px-4 py-2 rounded-lg shadow-lg shadow-cyan-900/10 md:items-center">
+                <div class="flex items-center gap-3 bg-[#0b1120] border border-[#334155] px-4 py-2 rounded-lg shadow-lg shadow-cyan-900/10 w-full md:w-auto justify-center md:justify-start">
                     <div class="relative flex h-3 w-3">
                       <span class="animate-ping-slow absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                       <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
@@ -87,102 +85,56 @@
                 </div>
             </div>
 
-            <div class="grid lg:grid-cols-3 gap-8 items-start">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
                 
-                <div class="space-y-6">
+                <div class="space-y-6 flex flex-col h-full">
                     
-                    <!-- <div class="bg-[#1e293b]/80 backdrop-blur-sm p-6 rounded-2xl border border-[#334155] relative overflow-hidden group hover:border-[#00d2ff]/50 transition-colors">
+                    <div class="bg-[#1e293b]/80 backdrop-blur-sm p-6 rounded-2xl border border-[#334155] relative overflow-hidden group hover:border-[#00d2ff]/50 transition-colors flex-1 flex flex-col justify-center">
                         <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-[#00d2ff]/10 to-transparent rounded-bl-3xl"></div>
                         
-                        <h3 class="text-[#00d2ff] font-bold text-xs uppercase tracking-widest mb-6 flex items-center gap-2">
+                        <h3 class="text-[#00d2ff] font-bold text-xs uppercase tracking-widest mb-8 flex items-center gap-2">
                             <i class="fa-solid fa-satellite-dish"></i> Lab Data
                         </h3>
 
-                        <div class="space-y-6">
+                        <div class="space-y-8">
                             <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300">
-                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors">
+                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
                                     <i class="fa-solid fa-envelope"></i>
                                 </div>
-                                <div>
-                                    <p class="text-[10px] text-slate-500 uppercase font-bold">Direct Mail</p>
-                                    <p class="text-white text-sm font-mono tracking-wide">contact@sphare.lab</p>
+                                <div class="overflow-hidden"> <p class="text-[10px] text-slate-500 uppercase font-bold">Direct Mail</p>
+                                    <p class="text-white text-sm font-mono tracking-wide break-all">contact@sphare.lab</p>
                                 </div>
                             </div>
 
                             <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-75">
-                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors">
+                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
                                     <i class="fa-solid fa-map-location-dot"></i>
                                 </div>
                                 <div>
                                     <p class="text-[10px] text-slate-500 uppercase font-bold">Base Station</p>
-                                    <p class="text-white text-sm">Kanpur, UP, India</p>
-                                    <p class="text-xs text-[#00d2ff] mt-1 font-mono">26.4499° N, 80.3319° E</p>
+                                    <p class="text-white text-sm">Lucknow, UP, India</p>
+                                    <!-- <p class="text-xs text-[#00d2ff] mt-1 font-mono">Lat: 26.4499° N</p> -->
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-100">
+                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-green-400 group-hover:border-green-400 transition-colors shrink-0">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] text-slate-500 uppercase font-bold">Active Window</p>
+                                    <p class="text-white text-sm">Mon - Fri</p>
+                                    <p class="text-xs text-green-400 mt-1 font-mono">10:00 - 22:00 IST</p>
                                 </div>
                             </div>
                         </div>
-                    </div> -->
+                    </div>
 
-                    <div class="bg-[#1e293b]/80 backdrop-blur-sm p-6 rounded-2xl border border-[#334155] relative overflow-hidden group hover:border-[#00d2ff]/50 transition-colors h-full flex flex-col justify-center">
-    
-    <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-[#00d2ff]/10 to-transparent rounded-bl-3xl"></div>
-    
-    <h3 class="text-[#00d2ff] font-bold text-xs uppercase tracking-widest mb-8 flex items-center gap-2">
-        <i class="fa-solid fa-satellite-dish"></i> Lab Data
-    </h3>
-
-    <div class="space-y-8"> <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300">
-            <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
-                <i class="fa-solid fa-envelope"></i>
-            </div>
-            <div>
-                <p class="text-[10px] text-slate-500 uppercase font-bold">Direct Mail</p>
-                <p class="text-white text-sm font-mono tracking-wide">contact@sphare.lab</p>
-            </div>
-        </div>
-
-        <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-75">
-            <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
-                <i class="fa-solid fa-map-location-dot"></i>
-            </div>
-            <div>
-                <p class="text-[10px] text-slate-500 uppercase font-bold">Base Station</p>
-                <p class="text-white text-sm">Kanpur, UP, India</p>
-                <p class="text-xs text-[#00d2ff] mt-1 font-mono">Lat: 26.4499° N</p>
-            </div>
-        </div>
-
-        <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-100">
-            <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-green-400 group-hover:border-green-400 transition-colors shrink-0">
-                <i class="fa-solid fa-clock"></i>
-            </div>
-            <div>
-                <p class="text-[10px] text-slate-500 uppercase font-bold">Active Window</p>
-                <p class="text-white text-sm">Mon - Fri</p>
-                <p class="text-xs text-green-400 mt-1 font-mono">10:00 - 22:00 IST</p>
-            </div>
-        </div>
-
-        <!-- <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-150">
-            <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-purple-400 group-hover:border-purple-400 transition-colors shrink-0">
-                <i class="fa-solid fa-network-wired"></i>
-            </div>
-            <div>
-                <p class="text-[10px] text-slate-500 uppercase font-bold mb-1">Network Nodes</p>
-                <div class="flex gap-2">
-                    <a href="#" class="px-2 py-1 bg-[#0f172a] border border-[#334155] rounded text-xs text-slate-300 hover:text-white hover:border-[#00d2ff] transition-all">GitHub</a>
-                    <a href="#" class="px-2 py-1 bg-[#0f172a] border border-[#334155] rounded text-xs text-slate-300 hover:text-white hover:border-[#0077b5] transition-all">LinkedIn</a>
-                </div>
-            </div> 
-        </div> -->
-
-    </div>
-</div>
-                    <div class="bg-[#0b1120] rounded-2xl border border-[#334155] overflow-hidden relative group">
+                    <div class="bg-[#0b1120] rounded-2xl border border-[#334155] overflow-hidden relative group shrink-0">
                         <div class="px-4 py-2 bg-[#020617] border-b border-[#334155] flex justify-between items-center">
                             <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Tactical Feed</span>
                             <div class="flex gap-1">
-                                <!-- <span class="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span> -->
-                                <span class="text-[10px] text-red-500 font-mono font-bold"><a href="https://www.google.com/maps/search/lucknow+amausi+metro+station/@26.7718029,80.8781809,642m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank">LIVE VIEW</a></span>
+                                <span class="text-[10px] text-red-500 font-mono font-bold animate-pulse">LIVE VIEW</span>
                             </div>
                         </div>
                         
@@ -191,14 +143,13 @@
                                 style="background-image: linear-gradient(#00d2ff 1px, transparent 1px), linear-gradient(90deg, #00d2ff 1px, transparent 1px); background-size: 20px 20px;">
                             </div>
                             
-                            <!-- <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114313.18136369062!2d80.2520846665793!3d26.44719283733235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c4770b127c4b5%3A0x85d0771d39a26368!2sKanpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1703774882046!5m2!1sen!2sin" 
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114313.23927299066!2d80.26056627042597!3d26.44738590623696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c4770b127c46f%3A0x1778302a9fbe7b41!2sKanpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1703923456789!5m2!1sen!2sin" 
                                 class="w-full h-full border-0 sci-fi-map opacity-80 group-hover:opacity-100 transition-opacity duration-500" 
                                 allowfullscreen="" 
                                 loading="lazy" 
                                 referrerpolicy="no-referrer-when-downgrade">
-                            </iframe> -->
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3395.176392887634!2d80.87604462523115!3d26.771415376731728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1slucknow%20amausi%20metro%20station!5e1!3m2!1sen!2sin!4v1767120369092!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </iframe>
 
                             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none">
                                 <div class="w-8 h-8 border border-[#00d2ff] rounded-full flex items-center justify-center animate-ping-slow"></div>
@@ -257,10 +208,9 @@
                 </div>
             </div>
             
-            
-          </div>
-          <div id="footer"></div>
-        </main>
+        </div>
+        <div id="footer"></div>
+      </main>
     </div>
 
     <script>
