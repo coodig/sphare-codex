@@ -16,24 +16,14 @@
         ]
     },
     {
-        "title": "explore.md",
-        "type": "file",
-        "path": "sphare-research-lab/explore.md"
-    },
-    {
-        "title": "future.md",
-        "type": "file",
-        "path": "sphare-research-lab/future.md"
-    },
-    {
-        "title": "index.html",
-        "type": "file",
-        "path": "sphare-research-lab/index.html"
-    },
-    {
         "title": "orbit",
         "type": "folder",
         "children": [
+            {
+                "title": "Readme.md",
+                "type": "file",
+                "path": "sphare-research-lab/orbit/Readme.md"
+            },
             {
                 "title": "docs",
                 "type": "folder",
@@ -120,35 +110,13 @@
         ]
     },
     {
-        "title": "orbit.md",
-        "type": "file",
-        "path": "sphare-research-lab/orbit.md"
-    },
-    {
         "title": "smail",
         "type": "folder",
         "children": [
             {
-                "title": "documentation",
-                "type": "folder",
-                "children": [
-                    {
-                        "title": "index.html",
-                        "type": "file",
-                        "path": "sphare-research-lab/smail/documentation/index.html"
-                    }
-                ]
-            },
-            {
-                "title": "notes",
-                "type": "folder",
-                "children": [
-                    {
-                        "title": "server.md",
-                        "type": "file",
-                        "path": "sphare-research-lab/smail/notes/server.md"
-                    }
-                ]
+                "title": "README.md",
+                "type": "file",
+                "path": "sphare-research-lab/smail/README.md"
             },
             {
                 "title": "roadmap.md",
@@ -158,25 +126,14 @@
         ]
     },
     {
-        "title": "spha",
-        "type": "folder",
-        "children": [
-            {
-                "title": "_sidebar.md",
-                "type": "file",
-                "path": "sphare-research-lab/spha/_sidebar.md"
-            },
-            {
-                "title": "index2.html",
-                "type": "file",
-                "path": "sphare-research-lab/spha/index2.html"
-            }
-        ]
-    },
-    {
         "title": "sphare-air",
         "type": "folder",
         "children": [
+            {
+                "title": "Readme.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-air/Readme.md"
+            },
             {
                 "title": "problem.md",
                 "type": "file",
@@ -186,23 +143,6 @@
                 "title": "roadmap.md",
                 "type": "file",
                 "path": "sphare-research-lab/sphare-air/roadmap.md"
-            },
-            {
-                "title": "v-0",
-                "type": "folder",
-                "children": [
-                    {
-                        "title": "v0.2",
-                        "type": "folder",
-                        "children": [
-                            {
-                                "title": "readme.md",
-                                "type": "file",
-                                "path": "sphare-research-lab/sphare-air/v-0/v0.2/readme.md"
-                            }
-                        ]
-                    }
-                ]
             }
         ]
     },
@@ -211,9 +151,25 @@
         "type": "folder",
         "children": [
             {
+                "title": "Readme.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-connect/Readme.md"
+            },
+            {
                 "title": "Roadmap.md",
                 "type": "file",
                 "path": "sphare-research-lab/sphare-connect/Roadmap.md"
+            }
+        ]
+    },
+    {
+        "title": "sphare-drive",
+        "type": "folder",
+        "children": [
+            {
+                "title": "Readme.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-drive/Readme.md"
             }
         ]
     }

@@ -192,12 +192,14 @@ function createMenuHTML(items) {
       const root = window.rootPath || "";
       const linkHref = `${root}docs.html?file=${item.path}`;
 
+      const displayName = item.title.replace(/\.[^/.]+$/,"");
+
       html += `
             <li class="file-item mb-1">
                 <a href="${linkHref}"
                 data-path="${item.path}" class="file-link group flex items-center gap-2 py-1.5 px-2 text-sm text-slate-400 hover:text-sphare-cyan rounded hover:bg-slate-800/50 transition-all">
                     <i class="fa-regular fa-file-lines text-xs group-hover:text-sphare-cyan"></i>
-                    ${item.title}
+                    ${displayName}
                 </a>
                 </li>`;
     }
