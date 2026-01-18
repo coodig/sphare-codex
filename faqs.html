@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ - Sphare Research Lab</title>
+    <link rel="icon" type="image/x-icon" href="../images/logo.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+              },
+            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
+            animation: { 
+              'fade-in': 'fadeIn 0.8s ease-out',
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      };
+    </script>
+    
+    <style>
+        /* Fix Layout Shift */
+        #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+        .faq-card:hover i { transform: scale(1.1); }
+    </style>
+  </head>
+
+  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
+    
+    <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+
+    <div class="flex flex-1 overflow-hidden">
+      
+      <main class="flex-1 overflow-y-auto relative px-4 py-6 sm:px-8 sm:py-10">
+        
+        <div class="hidden sm:block fixed top-20 right-20 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="hidden sm:block fixed bottom-10 left-40 w-72 h-72 bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto animate-fade-in relative z-10 pb-10">
+            
+            <div class="mb-10 flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+                <div>
+                    <h1 class="text-3xl md:text-4xl font-bold text-white mb-2 tracking-tight">
+                        Knowledge <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500">Base</span>
+                    </h1>
+                    <p class="text-slate-400 max-w-lg text-sm md:text-base">
+                        Access classified information regarding Protocols, Orbit Language, and Research Hardware.
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 bg-[#0b1120] border border-[#334155] px-4 py-2 rounded-lg shadow-lg shadow-cyan-900/10 w-full md:w-auto justify-center md:justify-start">
+                    <div class="relative flex h-3 w-3">
+                      <span class="animate-pulse-slow absolute inline-flex h-full w-full rounded-full bg-[#00d2ff] opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-3 w-3 bg-[#00d2ff]"></span>
+                    </div>
+                    <div class="text-xs font-mono">
+                        <span class="text-slate-400">DATABASE:</span> <span class="text-[#00d2ff] font-bold">ONLINE</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-flask transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">What is Sphare Codex?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Sphare Codex is the central documentation hub and research lab for the entire <strong>Sphare Ecosystem</strong>. It hosts roadmaps, technical docs, and whitepapers for projects like Orbit, Sphare Air, and S-Mail.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-code transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">What is Orbit Language?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Orbit is a <strong>Hinglish-first programming language</strong> designed to make coding human. It allows you to write code using natural logic (e.g., <code>manlo</code>, <code>bol</code>, <code>agar</code>) instead of complex syntax.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-hand transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">What is Sphare Air?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Sphare Air is a futuristic <strong>"Air Mouse" & Gesture Control System</strong> powered by Computer Vision. It follows the philosophy of "No sensors, just a camera," allowing touchless interaction.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-brands fa-github transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">Is this Open Source?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Yes! Most projects under Sphare Research Lab, including Orbit and Sphare Codex, are open-source. We believe in community-driven innovation and transparent development.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-layer-group transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">How do I navigate docs?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Use the <strong>Sidebar</strong> to explore different projects. You can search for specific topics using the search bar, or click on folders to reveal detailed Markdown documentation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-envelope transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">How can I contribute?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                We welcome developers, designers, and visionaries. You can check our project repositories for open issues or contact us directly via the Contact page.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-graduation-cap transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">Is Orbit hard to learn?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Not at all! If you understand basic Hindi/English logic, you already know 50% of Orbit. It is designed specifically for students and beginners.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-video transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">Hardware for Sphare Air?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Just a standard <strong>Webcam</strong>! Sphare Air's "Vision Engine" is optimized to detect hand gestures using standard RGB cameras, eliminating the need for sensors.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-wifi transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">Can I use Docs offline?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Yes. Since Sphare Codex is open-source, you can clone the repo. The site is built with static HTML & Markdown, so it runs perfectly on local machines.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-server transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">How is this site built?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Sphare Codex is built for speed using <strong>HTML5, Tailwind CSS, and Vanilla JS</strong>. We use a custom Python script to convert folder structures into dynamic JSON menus.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-bug transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">I found a bug, what now?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                Please head over to our <strong>GitHub Issues</strong> page and submit a report. Include screenshots and details so our team can fix it in the next update.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-card bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b]/80 transition-all duration-300 group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
+                            <i class="fa-solid fa-rocket transition-transform duration-300"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold mb-2 group-hover:text-[#00d2ff] transition-colors">What's coming next?</h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                We are actively working on <strong>Orbit v1.0</strong> and the <strong>Sphare Connect</strong> IoT protocol. View detailed timelines by clicking project folders in the sidebar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+        </div>
+        
+        <div id="footer"></div>
+      </main>
+    </div>
+
+    <script>
+      // Setting root path for script.js to load components correctly
+      window.rootPath = "../"; 
+    </script>
+    <script src="../assets/js/script.js"></script>
+  </body>
+</html>

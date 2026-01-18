@@ -1,78 +1,63 @@
-<nav
-  class="h-16 dark:bg-sphare-darker border-b border-slate-200 dark:border-sphare-border flex items-center justify-between px-6 z-50 shrink-0 transition-colors duration-300"
->
-  <!-- <div class="flex items-center gap-4">
+<nav class="h-16 bg-[#020617] border-b border-[#1e293b] flex items-center justify-between px-4 md:px-6 sticky top-0 z-50 transition-colors duration-300">
+  
+  <div class="flex items-center gap-3">
+    
+    <button id="sidebar-toggle-btn" class="hidden md:hidden text-slate-400 hover:text-[#00d2ff] text-xl p-2 mr-1 transition-colors">
+      <i class="fa-solid fa-bars-staggered"></i>
+    </button>
+
     <a href="index.html" class="flex items-center">
-      <img src="images/logo.png" alt="Sphare Codex" class="h-8 w-auto" />
+      <img 
+        src="images/logo.png" 
+        alt="Sphare Codex" 
+        class="h-6 md:h-8 lg:h-10 w-auto transition-all duration-300" 
+      />
     </a>
-  </div> -->
-<div class="flex items-center gap-4">
-  <a href="index.html" class="flex items-center">
-    <img 
-      src="images/logo.png" 
-      alt="Sphare Codex" 
-      class="h-6 md:h-8 lg:h-10 w-auto transition-all duration-300" 
-    />
-  </a>
-</div>
-  <div class="hidden md:flex flex-1 max-w-md ml-12">
-    <div class="relative w-full">
-      <span
-        class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-400"
-      >
+  </div>
+
+  <div class="hidden md:flex flex-1 max-w-md ml-12 me-3">
+    <div class="relative w-full group">
+      <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-500 group-focus-within:text-[#00d2ff] transition-colors">
         <i class="fa-solid fa-search"></i>
       </span>
       <input
         type="text"
         id="search-input"
-        class="w-full bg-slate-100 dark:bg-slate-800 text-sm rounded-md pl-10 pr-4 py-2 border border-transparent focus:border-sphare-cyan focus:ring-1 focus:ring-sphare-cyan focus:outline-none transition-all placeholder-gray-500 dark:text-white"
+        class="w-full bg-[#0f172a] text-slate-200 text-sm rounded-md pl-10 pr-4 py-2 border border-[#334155] focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:outline-none transition-all placeholder-gray-600"
         placeholder="Search documentation..."
       />
     </div>
   </div>
-  <!-- <a href="../pages/docs.html" class="hover:text-sphare-cyan transition-colors">Docs</a>
-  <a href="../pages/contact.html" class="hover:text-sphare-cyan transition-colors">Contact Us</a>
-  <a href="../pages/about.html" class="hover:text-sphare-cyan transition-colors">About Us</a> -->
 
-  <!-- <div class="flex items-center gap-6 text-sm font-medium">
-    <a href="../index.html" class="hover:text-sphare-cyan transition-colors">Home</a>
-    <a href="docs.html" class="hover:text-sphare-cyan transition-colors">Docs</a>
-    <a href="contact.html" class="hover:text-sphare-cyan transition-colors">Contact Us</a>
-    <a href="about.html" class="hover:text-sphare-cyan transition-colors">About Us</a>
-  </div> -->
+  <div class="flex items-center gap-4">
+    
+    <div class="hidden md:flex items-center gap-6">
+      <a href="index.html" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Home</a>
+      <a href="docs.html?file=sphare-research-lab/README.md" class="text-sm font-medium text-slate-300 hover:text-[#00d2ff] transition-colors">Documentation</a>
+      <a href="about.html" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">About Us</a>
+      <a href="contact.html" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Contact Us</a>
+      </div>
 
-  <div class="hidden md:flex items-center gap-6">
-    <a
-      href="index.html"
-      class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
-      >Home</a
-    >
-
-    <!-- href="docs.html" -->
-    <a
-      href="docs.html?file=sphare-research-lab/README.md"
-      class="text-sm font-medium text-slate-300 hover:text-[#00d2ff] transition-colors"
-      >Documentation</a
-    >
-
-    <a
-      href="about.html"
-      class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
-      >About Us</a
-    >
-    <a
-      href="contact.html"
-      class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
-      >Contact Us</a
-    >
-    <a
-      href="terms.html"
-      class="text-sm font-medium text-slate-300 hover:text-white transition-colors"
-      >T&C</a
-    >
+    <button id="navbar-toggle-btn" class="md:hidden text-slate-300 hover:text-white text-xl p-2 transition-colors">
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+    </button>
   </div>
 
-  <button class="md:hidden text-slate-300 text-xl">
-    <i class="fa-solid fa-bars"></i>
-  </button>
+  <div id="mobile-nav-menu" class="hidden absolute top-16 left-0 w-full bg-[#0f172a] border-b border-[#1e293b] p-4 flex flex-col gap-4 shadow-2xl z-40">
+    
+    <div class="relative w-full">
+        <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-gray-500">
+            <i class="fa-solid fa-search"></i>
+        </span>
+        <input type="text" placeholder="Search docs..." class="w-full bg-[#1e293b] border border-[#334155] text-white text-sm rounded-md pl-10 pr-4 py-2 focus:border-[#00d2ff] focus:outline-none">
+    </div>
+
+    <a href="index.html" class="text-slate-300 hover:text-[#00d2ff] py-2 px-2 border-b border-[#1e293b]">Home</a>
+    <a href="docs.html?file=sphare-research-lab/README.md" class="text-slate-300 hover:text-[#00d2ff] py-2 px-2 border-b border-[#1e293b]">Documentation</a>
+    <a href="about.html" class="text-slate-300 hover:text-[#00d2ff] py-2 px-2 border-b border-[#1e293b]">About Us</a>
+    <a href="contact.html" class="text-slate-300 hover:text-[#00d2ff] py-2 px-2 border-b border-[#1e293b]">Contact Us</a>
+    <a href="terms.html" class="text-slate-300 hover:text-[#00d2ff] py-2 px-2 border-b border-[#1e293b]">T&C</a>
+    <a href="faq.html" class="text-slate-300 hover:text-[#00d2ff] py-2 px-2">FAQs</a>
+  </div>
+
 </nav>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Directory - Sphare Codex</title>
+    <link rel="icon" type="image/x-icon" href="images/logo.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+              },
+            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+    <style>
+         #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+         .card-glow:hover {
+             box-shadow: 0 0 20px rgba(0, 210, 255, 0.15);
+         }
+    </style>
+  </head>
+
+  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
+    
+    <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+
+    <div class="flex flex-1 overflow-hidden">
+      
+      <main id="main-scroll-container" class="flex-1 overflow-y-auto relative p-6 md:p-10">
+        
+        <div class="fixed top-20 right-0 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="fixed bottom-0 left-0 w-[400px] h-[400px] bg-cyan-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10 pb-20">
+            
+            <div class="text-center mb-16 space-y-4" data-aos="fade-down">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00d2ff]/10 border border-[#00d2ff]/20 text-[#00d2ff] text-xs font-bold uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-[#00d2ff] animate-pulse"></span>
+                    Root Access Granted
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-white tracking-tight">
+                    System <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500">Directory</span>
+                </h1>
+                <p class="text-slate-400 max-w-2xl mx-auto">
+                    Select a module to access its specific documentation, architecture, and source code.
+                </p>
+
+                <div class="max-w-md mx-auto mt-8 relative group">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <i class="fa-solid fa-search text-slate-500 group-focus-within:text-[#00d2ff] transition-colors"></i>
+                    </div>
+                    <input type="text" id="project-search" placeholder="Filter modules (e.g., Orbit, Air...)" 
+                        class="block w-full pl-10 pr-3 py-3 border border-[#334155] rounded-xl leading-5 bg-[#0b1120] text-slate-300 placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all duration-300 sm:text-sm">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
+
+                <a href="docs.html?project=Orbit&file=sphare-research-lab/orbit/Readme.md" class="project-card group block h-full" data-name="orbit language compiler">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-sm border border-[#334155] rounded-2xl p-6 h-full hover:border-[#00d2ff] hover:bg-[#1e293b] card-glow transition-all duration-300 relative overflow-hidden flex flex-col">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="fa-solid fa-globe text-6xl text-purple-400"></i></div>
+                        
+                        <div class="w-12 h-12 bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-400 border border-purple-500/20">
+                            <i class="fa-solid fa-code text-xl"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors">Orbit Lang</h3>
+                        <p class="text-sm text-slate-400 mb-6 flex-1">
+                            Hinglish-based programming language. Features custom syntax compiler and memory management.
+                        </p>
+                        
+                        <div class="border-t border-[#334155] pt-4 flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-solid fa-circle text-green-500 text-[8px] mr-1"></i> Active</span>
+                            <span class="text-xs text-[#00d2ff] font-medium flex items-center gap-1">Open Docs <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="docs.html?project=sphare-air&file=sphare-research-lab/sphare-air/Readme.md" class="project-card group block h-full" data-name="sphare air cv computer vision">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-sm border border-[#334155] rounded-2xl p-6 h-full hover:border-[#00d2ff] hover:bg-[#1e293b] card-glow transition-all duration-300 relative overflow-hidden flex flex-col">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="fa-solid fa-hand text-6xl text-blue-400"></i></div>
+                        
+                        <div class="w-12 h-12 bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-blue-400 border border-blue-500/20">
+                            <i class="fa-solid fa-camera text-xl"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">Sphare Air</h3>
+                        <p class="text-sm text-slate-400 mb-6 flex-1">
+                            Touchless gesture control system using OpenCV. Control mouse and keyboard with hand signs.
+                        </p>
+                        
+                        <div class="border-t border-[#334155] pt-4 flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-solid fa-circle text-yellow-500 text-[8px] mr-1"></i> Beta</span>
+                            <span class="text-xs text-[#00d2ff] font-medium flex items-center gap-1">Open Docs <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="docs.html?project=smail&file=sphare-research-lab/smail/README.md" class="project-card group block h-full" data-name="smail server backend">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-sm border border-[#334155] rounded-2xl p-6 h-full hover:border-[#00d2ff] hover:bg-[#1e293b] card-glow transition-all duration-300 relative overflow-hidden flex flex-col">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="fa-solid fa-server text-6xl text-green-400"></i></div>
+                        
+                        <div class="w-12 h-12 bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-400 border border-green-500/20">
+                            <i class="fa-solid fa-envelope text-xl"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors">Smail Server</h3>
+                        <p class="text-sm text-slate-400 mb-6 flex-1">
+                            Custom SMTP/IMAP protocol implementation for secure internal communication within the ecosystem.
+                        </p>
+                        
+                        <div class="border-t border-[#334155] pt-4 flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-solid fa-circle text-green-500 text-[8px] mr-1"></i> Stable</span>
+                            <span class="text-xs text-[#00d2ff] font-medium flex items-center gap-1">Open Docs <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="docs.html?project=sphare-connect&file=sphare-research-lab/sphare-connect/README.md" class="project-card group block h-full" data-name="sphare connect remote desktop">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-sm border border-[#334155] rounded-2xl p-6 h-full hover:border-[#00d2ff] hover:bg-[#1e293b] card-glow transition-all duration-300 relative overflow-hidden flex flex-col">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="fa-solid fa-network-wired text-6xl text-orange-400"></i></div>
+                        
+                        <div class="w-12 h-12 bg-orange-900/30 rounded-lg flex items-center justify-center mb-4 text-orange-400 border border-orange-500/20">
+                            <i class="fa-solid fa-desktop text-xl"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors">Sphare Connect</h3>
+                        <p class="text-sm text-slate-400 mb-6 flex-1">
+                            Remote Desktop Protocol (RDP) application for seamless screen sharing and control.
+                        </p>
+                        
+                        <div class="border-t border-[#334155] pt-4 flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-solid fa-circle text-red-500 text-[8px] mr-1"></i> Dev</span>
+                            <span class="text-xs text-[#00d2ff] font-medium flex items-center gap-1">Open Docs <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <a href="docs.html?project=compiler&file=sphare-research-lab/compiler/README.md" class="project-card group block h-full" data-name="system compiler core">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-sm border border-[#334155] rounded-2xl p-6 h-full hover:border-[#00d2ff] hover:bg-[#1e293b] card-glow transition-all duration-300 relative overflow-hidden flex flex-col">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="fa-solid fa-terminal text-6xl text-slate-400"></i></div>
+                        
+                        <div class="w-12 h-12 bg-slate-800 rounded-lg flex items-center justify-center mb-4 text-slate-300 border border-slate-600">
+                            <i class="fa-solid fa-gears text-xl"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-[#00d2ff] transition-colors">Core Compiler</h3>
+                        <p class="text-sm text-slate-400 mb-6 flex-1">
+                            The backbone of the system. Translates Orbit code into machine-readable binaries.
+                        </p>
+                        
+                        <div class="border-t border-[#334155] pt-4 flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-solid fa-circle text-green-500 text-[8px] mr-1"></i> Stable</span>
+                            <span class="text-xs text-[#00d2ff] font-medium flex items-center gap-1">Open Docs <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="docs.html?project=sphare-drive&file=sphare-research-lab/sphare-drive/README.md" class="project-card group block h-full" data-name="sphare drive cloud storage">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-sm border border-[#334155] rounded-2xl p-6 h-full hover:border-[#00d2ff] hover:bg-[#1e293b] card-glow transition-all duration-300 relative overflow-hidden flex flex-col">
+                        <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="fa-solid fa-cloud text-6xl text-cyan-400"></i></div>
+                        
+                        <div class="w-12 h-12 bg-cyan-900/30 rounded-lg flex items-center justify-center mb-4 text-cyan-400 border border-cyan-500/20">
+                            <i class="fa-solid fa-hard-drive text-xl"></i>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">Sphare Drive</h3>
+                        <p class="text-sm text-slate-400 mb-6 flex-1">
+                            Decentralized storage solution integrated with the ecosystem file structure.
+                        </p>
+                        
+                        <div class="border-t border-[#334155] pt-4 flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-solid fa-circle text-yellow-500 text-[8px] mr-1"></i> Planned</span>
+                            <span class="text-xs text-[#00d2ff] font-medium flex items-center gap-1">Open Docs <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+        <div id="footer"></div>
+      </main>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      const scrollElement = document.querySelector("#main-scroll-container");
+      AOS.init({
+        container: scrollElement,
+        duration: 800,
+        once: true,
+        offset: 50
+      });
+      scrollElement.addEventListener('scroll', function() { AOS.refresh(); });
+
+      // SEARCH FILTER LOGIC
+      const searchInput = document.getElementById('project-search');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      searchInput.addEventListener('input', (e) => {
+        const term = e.target.value.toLowerCase();
+        
+        projectCards.forEach(card => {
+            const name = card.getAttribute('data-name').toLowerCase();
+            if (name.includes(term)) {
+                card.style.display = "block";
+                // Animation reset
+                card.classList.add("aos-animate");
+            } else {
+                card.style.display = "none";
+            }
+        });
+        AOS.refresh();
+      });
+    </script>
+  </body>
+</html>

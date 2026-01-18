@@ -1,12 +1,31 @@
-<aside
-  class="w-64 h-full dark:bg-sphare-darker border-r border-slate-200 dark:border-sphare-border flex flex-col overflow-y-auto shrink-0 hidden md:flex transition-colors duration-300"
+<aside 
+  id="sidebar-container"
+  class="fixed inset-y-0 left-0 z-[60] md:z-auto w-64 bg-[#020617] border-r border-[#1e293b] transform -translate-x-full md:translate-x-0 md:static md:flex flex-col transition-transform duration-300 ease-in-out h-full md:h-[calc(100vh-4rem)] overflow-y-auto shrink-0"
 >
+  
+  <div class="md:hidden flex justify-between items-center p-4 border-b border-[#1e293b] bg-[#020617]">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-layer-group text-[#00d2ff]"></i>
+        <span class="text-slate-200 font-bold text-sm uppercase tracking-wide">Explorer</span>
+      </div>
+      <button id="sidebar-close-btn" class="text-slate-400 hover:text-white transition-colors p-1">
+          <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+  </div>
+
   <ul class="flex flex-col py-4">
-    <li
-      class="px-6 py-2 text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider"
-    >
-      Projects
+    <li class="px-6 py-2 text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">
+      Projects Directory
     </li>
-    <div id="sidebar-menu" class="text-sm text-slate-300 px-4"></div>
+    
+    <div id="sidebar-menu" class="text-sm text-slate-300 px-4 space-y-1">
+      <div class="animate-pulse space-y-3 mt-2 px-2">
+          <div class="h-2 bg-slate-800 rounded w-3/4"></div>
+          <div class="h-2 bg-slate-800 rounded w-1/2"></div>
+          <div class="h-2 bg-slate-800 rounded w-5/6"></div>
+      </div>
+    </div>
   </ul>
 </aside>
+
+<div id="sidebar-overlay" class="fixed inset-0 bg-black/80 z-[55] hidden md:hidden backdrop-blur-sm transition-opacity"></div>

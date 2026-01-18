@@ -172,5 +172,16 @@
                 "path": "sphare-research-lab/sphare-drive/Readme.md"
             }
         ]
+    },
+    {
+        "title": "sphare-forum",
+        "type": "folder",
+        "children": [
+            {
+                "title": "readme.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-forum/readme.md"
+            }
+        ]
     }
 ]

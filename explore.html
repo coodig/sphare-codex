@@ -1,220 +1,4 @@
-<!-- <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sphare Research Lab</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/sidebar.css" />
-    <link rel="stylesheet" href="assets/css/sphare-markdown.css" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: { sans: ["Roboto", "sans-serif"] },
-          },
-        },
-      };
-    </script>
-  </head>
-
-  <body class="bg-[#0f172a] text-[#cbd5e1] font-sans min-h-screen p-8">
-    <div id="navbar"></div>
-
-    <div class="max-w-5xl mx-auto space-y-16 animate-fade-in pb-10">
-      <div class="text-center space-y-6">
-        <div
-          class="inline-block p-6 rounded-full bg-[#00d2ff]/10 mb-4 border border-[#00d2ff]/20 shadow-[0_0_15px_rgba(0,210,255,0.3)]"
-        >
-          <i class="fa-solid fa-flask text-4xl text-[#00d2ff]"></i>
-        </div>
-        <h1 class="text-4xl md:text-5xl font-bold text-white tracking-tight">
-          Inside the
-          <span
-            class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500"
-            >Laboratory</span
-          >
-        </h1>
-        <p class="text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed">
-          "Engineering the bridge between human intent and digital execution."
-          <br />
-          Sphare Research Lab is a solo-operated facility dedicated to Low-Level
-          Systems, Computer Vision, and Language Design.
-        </p>
-      </div>
-
-      <div>
-        <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
-          <i class="fa-solid fa-microchip text-[#00d2ff]"></i> The Tech Arsenal
-        </h2>
-
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div
-            class="bg-[#1e293b] border border-[#334155] p-4 rounded-lg text-center hover:border-[#00d2ff] hover:shadow-lg hover:shadow-cyan-500/10 transition-all group"
-          >
-            <i
-              class="fa-solid fa-c text-4xl text-blue-500 mb-3 group-hover:scale-110 transition-transform"
-            ></i>
-            <h3 class="font-bold text-white">C++ Core</h3>
-            <p class="text-xs text-slate-500 mt-1">High Performance Logic</p>
-          </div>
-
-          <div
-            class="bg-[#1e293b] border border-[#334155] p-4 rounded-lg text-center hover:border-[#FFD43B] hover:shadow-lg hover:shadow-yellow-500/10 transition-all group"
-          >
-            <i
-              class="fa-brands fa-python text-4xl text-[#FFD43B] mb-3 group-hover:scale-110 transition-transform"
-            ></i>
-            <h3 class="font-bold text-white">Python</h3>
-            <p class="text-xs text-slate-500 mt-1">AI & Scripting</p>
-          </div>
-
-          <div
-            class="bg-[#1e293b] border border-[#334155] p-4 rounded-lg text-center hover:border-green-500 hover:shadow-lg hover:shadow-green-500/10 transition-all group"
-          >
-            <i
-              class="fa-solid fa-eye text-4xl text-green-500 mb-3 group-hover:scale-110 transition-transform"
-            ></i>
-            <h3 class="font-bold text-white">OpenCV</h3>
-            <p class="text-xs text-slate-500 mt-1">The Vision Engine</p>
-          </div>
-
-          <div
-            class="bg-[#1e293b] border border-[#334155] p-4 rounded-lg text-center hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all group"
-          >
-            <i
-              class="fa-brands fa-html5 text-4xl text-orange-500 mb-3 group-hover:scale-110 transition-transform"
-            ></i>
-            <h3 class="font-bold text-white">Web Stack</h3>
-            <p class="text-xs text-slate-500 mt-1">Interface Layer</p>
-          </div>
-        </div>
-      </div>
-
-      <div
-        class="grid md:grid-cols-2 gap-8 items-center bg-[#0b1120] border border-[#334155] rounded-xl p-8 relative overflow-hidden"
-      >
-        <div
-          class="absolute -right-10 -top-10 w-64 h-64 bg-[#00d2ff] opacity-5 rounded-full blur-3xl"
-        ></div>
-
-        <div>
-          <h3 class="text-xl font-bold text-white mb-4">
-            🖥️ Primary Workstation
-          </h3>
-          <ul class="space-y-4">
-            <li class="flex items-center gap-4 text-slate-300">
-              <div
-                class="w-10 h-10 rounded bg-[#1e293b] flex items-center justify-center text-[#00d2ff] border border-[#334155]"
-              >
-                <i class="fa-solid fa-memory"></i>
-              </div>
-              <div>
-                <p class="text-xs text-slate-500 uppercase tracking-wider">
-                  Memory
-                </p>
-                <p class="font-mono">16GB DDR4 / High Bandwidth</p>
-              </div>
-            </li>
-            <li class="flex items-center gap-4 text-slate-300">
-              <div
-                class="w-10 h-10 rounded bg-[#1e293b] flex items-center justify-center text-[#00d2ff] border border-[#334155]"
-              >
-                <i class="fa-solid fa-microchip"></i>
-              </div>
-              <div>
-                <p class="text-xs text-slate-500 uppercase tracking-wider">
-                  Processor
-                </p>
-                <p class="font-mono">Intel Core / Multi-Threaded</p>
-              </div>
-            </li>
-            <li class="flex items-center gap-4 text-slate-300">
-              <div
-                class="w-10 h-10 rounded bg-[#1e293b] flex items-center justify-center text-[#00d2ff] border border-[#334155]"
-              >
-                <i class="fa-solid fa-keyboard"></i>
-              </div>
-              <div>
-                <p class="text-xs text-slate-500 uppercase tracking-wider">
-                  Interface
-                </p>
-                <p class="font-mono">VS Code / Dark Theme / Custom Keybinds</p>
-              </div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="border-l border-[#334155] pl-8 hidden md:block">
-          <blockquote class="text-xl italic text-slate-400">
-            "Hardware is the body. <br />
-            <span class="text-[#00d2ff] font-bold">Software is the soul.</span>
-            <br />
-            We build the soul."
-          </blockquote>
-          <div class="mt-6 flex gap-2">
-            <span
-              class="px-2 py-1 bg-green-500/10 text-green-400 text-xs rounded border border-green-500/20"
-              >System Stable</span
-            >
-            <span
-              class="px-2 py-1 bg-blue-500/10 text-blue-400 text-xs rounded border border-blue-500/20"
-              >Compiling...</span
-            >
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <h2 class="text-2xl font-bold text-white mb-8">Evolution Log</h2>
-        <div class="border-l-2 border-[#334155] ml-4 space-y-8 pl-8 relative">
-          <div class="relative">
-            <span
-              class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-[#0f172a] border-2 border-[#00d2ff] shadow-[0_0_10px_#00d2ff]"
-            ></span>
-            <h3 class="text-lg font-bold text-white">2025: The Awakening</h3>
-            <p class="text-sm text-[#00d2ff] mb-2">Current Phase</p>
-            <p class="text-slate-400">
-              Launch of Sphare Codex. Development of Sphare Air (Computer Vision
-              Mouse) reaches Beta stage.
-            </p>
-          </div>
-
-          <div class="relative">
-            <span
-              class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-[#0f172a] border-2 border-slate-600"
-            ></span>
-            <h3 class="text-lg font-bold text-white">2024: Foundation</h3>
-            <p class="text-sm text-slate-500 mb-2">Previous Phase</p>
-            <p class="text-slate-400">
-              Conceptualization of "Orbit" Language. Started advanced C++
-              research and memory management studies.
-            </p>
-          </div>
-
-          <div class="relative">
-            <span
-              class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-[#0f172a] border-2 border-slate-600"
-            ></span>
-            <h3 class="text-lg font-bold text-white">Origin</h3>
-            <p class="text-slate-400">"Hello World". The journey began.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </body>
-  <script src="assets/js/script.js"></script>
-</html> -->
+<!-- 
 
 <!DOCTYPE html>
 <html lang="en">
@@ -226,7 +10,6 @@
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="../assets/css/style.css" />
-    <!-- <link rel="stylesheet" href="../assets/css/sidebar.css" /> -->
     <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
@@ -264,17 +47,14 @@
     </script>
 
     <style>
-        /* Navbar Layout Fix */
         #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
         
-        /* Terminal Typing Effect */
         .terminal-text::after {
             content: '|';
             animation: blink 1s infinite;
         }
         @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
         
-        /* Grid Background for Tech feel */
         .tech-grid-bg {
             background-image: linear-gradient(rgba(0, 210, 255, 0.03) 1px, transparent 1px),
             linear-gradient(90deg, rgba(0, 210, 255, 0.03) 1px, transparent 1px);
@@ -289,7 +69,6 @@
 
     <div class="flex flex-1 overflow-hidden">
       
-      <!-- <div id="sidebar"></div> -->
 
       <main class="flex-1 overflow-y-auto relative tech-grid-bg">
         
@@ -457,5 +236,311 @@
       window.rootPath = "../"; 
     </script>
     <script src="../assets/js/script.js"></script>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Lab - Sphare Research</title>
+    <link rel="icon" type="image/x-icon" href="images/logo.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/sphare-markdown.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+              },
+            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
+            animation: { 
+              'fade-in': 'fadeIn 0.8s ease-out',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              }
+            }
+          },
+        },
+      };
+    </script>
+
+    <style>
+        /* Navbar Layout Fix */
+        #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+        
+        /* Terminal Typing Effect */
+        .terminal-text::after {
+            content: '|';
+            animation: blink 1s infinite;
+        }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+        
+        /* Grid Background for Tech feel */
+        .tech-grid-bg {
+            background-image: linear-gradient(rgba(0, 210, 255, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 210, 255, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        /* Timeline Connector Gradient */
+        .timeline-gradient {
+            background: linear-gradient(to bottom, #00d2ff, #334155 80%);
+        }
+    </style>
+  </head>
+
+  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
+    
+    <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+
+    <div class="flex flex-1 overflow-hidden">
+      
+      <main class="flex-1 overflow-y-auto relative tech-grid-bg">
+        
+        <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[#00d2ff]/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-6 py-10 animate-fade-in relative z-10 pb-20">
+            
+            <div class="text-center space-y-6 mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00d2ff]/10 border border-[#00d2ff]/20 text-[#00d2ff] text-xs font-bold uppercase tracking-widest shadow-[0_0_15px_rgba(0,210,255,0.2)]">
+                    <span class="w-2 h-2 rounded-full bg-[#00d2ff] animate-pulse"></span>
+                    Restricted Area
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-white tracking-tight">
+                    Inside the <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500">Laboratory</span>
+                </h1>
+                <p class="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                    "Engineering the bridge between human intent and digital execution." <br>
+                    Welcome to the core facility where <span class="text-white">Orbit</span>, <span class="text-white">Air</span>, and <span class="text-white">Codex</span> are forged.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16 opacity-70">
+                <div class="bg-[#0b1120] border border-[#334155] p-3 rounded-lg">
+                    <p class="text-[10px] text-slate-500 uppercase">System Status</p>
+                    <p class="text-green-400 font-mono text-sm">OPERATIONAL</p>
+                </div>
+                <div class="bg-[#0b1120] border border-[#334155] p-3 rounded-lg">
+                    <p class="text-[10px] text-slate-500 uppercase">Uptime</p>
+                    <p class="text-[#00d2ff] font-mono text-sm">99.98%</p>
+                </div>
+                <div class="bg-[#0b1120] border border-[#334155] p-3 rounded-lg">
+                    <p class="text-[10px] text-slate-500 uppercase">Compile Engine</p>
+                    <p class="text-yellow-400 font-mono text-sm">V.2.1.0 Beta</p>
+                </div>
+                <div class="bg-[#0b1120] border border-[#334155] p-3 rounded-lg">
+                    <p class="text-[10px] text-slate-500 uppercase">Security</p>
+                    <p class="text-red-400 font-mono text-sm">ENCRYPTED</p>
+                </div>
+            </div>
+
+            <div class="mb-16">
+                <h2 class="text-xl font-bold text-white mb-8 flex items-center gap-3 border-b border-[#334155] pb-4">
+                    <i class="fa-solid fa-microchip text-[#00d2ff]"></i> The Tech Arsenal
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-[#1e293b]/50 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#00d2ff] hover:bg-[#1e293b] transition-all group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-20"><i class="fa-solid fa-c text-6xl"></i></div>
+                        <h3 class="font-bold text-white text-lg mb-1">C++ Core</h3>
+                        <p class="text-xs text-slate-400 mb-4">High Performance Logic</p>
+                        <div class="w-full bg-[#0f172a] h-1.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-500 h-full w-[95%]"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-[#1e293b]/50 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-[#FFD43B] hover:bg-[#1e293b] transition-all group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-20"><i class="fa-brands fa-python text-6xl"></i></div>
+                        <h3 class="font-bold text-white text-lg mb-1">Python</h3>
+                        <p class="text-xs text-slate-400 mb-4">AI & Auto-Scripting</p>
+                        <div class="w-full bg-[#0f172a] h-1.5 rounded-full overflow-hidden">
+                            <div class="bg-[#FFD43B] h-full w-[85%]"></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-[#1e293b]/50 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-green-500 hover:bg-[#1e293b] transition-all group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-20"><i class="fa-solid fa-eye text-6xl"></i></div>
+                        <h3 class="font-bold text-white text-lg mb-1">OpenCV</h3>
+                        <p class="text-xs text-slate-400 mb-4">The Vision Engine</p>
+                        <div class="w-full bg-[#0f172a] h-1.5 rounded-full overflow-hidden">
+                            <div class="bg-green-500 h-full w-[80%]"></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-[#1e293b]/50 backdrop-blur-md border border-[#334155] p-6 rounded-xl hover:border-orange-500 hover:bg-[#1e293b] transition-all group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-20"><i class="fa-brands fa-html5 text-6xl"></i></div>
+                        <h3 class="font-bold text-white text-lg mb-1">Web Stack</h3>
+                        <p class="text-xs text-slate-400 mb-4">Interface Layer</p>
+                        <div class="w-full bg-[#0f172a] h-1.5 rounded-full overflow-hidden">
+                            <div class="bg-orange-500 h-full w-[90%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <div class="bg-[#0b1120] border border-[#334155] rounded-xl p-8 relative overflow-hidden flex flex-col justify-center">
+                    <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-[#00d2ff] opacity-5 rounded-full blur-3xl"></div>
+                    <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-server text-[#00d2ff]"></i> Primary Unit
+                    </h3>
+                    <ul class="space-y-6">
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded bg-[#1e293b] flex items-center justify-center text-[#00d2ff] border border-[#334155] shrink-0">
+                                <i class="fa-solid fa-memory"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-slate-500 uppercase tracking-wider">Memory</p>
+                                <p class="font-mono text-slate-200">16GB DDR4 <span class="text-xs text-slate-500">/ High Bandwidth</span></p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded bg-[#1e293b] flex items-center justify-center text-[#00d2ff] border border-[#334155] shrink-0">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-slate-500 uppercase tracking-wider">Processor</p>
+                                <p class="font-mono text-slate-200">Intel Core <span class="text-xs text-slate-500">/ Multi-Threaded</span></p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-[#020617] border border-[#334155] rounded-xl p-4 font-mono text-xs md:text-sm overflow-hidden relative shadow-2xl">
+                    <div class="flex items-center gap-2 mb-4 border-b border-[#334155] pb-2">
+                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        <span class="ml-2 text-slate-500">sphare_core.exe</span>
+                    </div>
+                    <div class="space-y-1 text-slate-300">
+                        <p><span class="text-green-400">user@sphare:~$</span> ./init_lab.sh</p>
+                        <p class="text-slate-500">[INFO] Loading core modules...</p>
+                        <p class="text-slate-500">[INFO] Connecting to neural link... <span class="text-green-400">OK</span></p>
+                        <p class="text-slate-500">[INFO] Orbit Compiler v0.2 loaded.</p>
+                        <p class="text-slate-500">[WARN] Memory usage at 45%.</p>
+                        <p class="text-blue-400">>> Initializing Sphare Air vision protocols...</p>
+                        <p class="terminal-text">_</p> </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-white mb-8 border-l-4 border-[#00d2ff] pl-3 flex items-center gap-3">
+                    Evolution Log <span class="text-xs font-normal text-slate-500 bg-[#1e293b] px-2 py-1 rounded border border-[#334155]">v.2.0</span>
+                </h2>
+                
+                <div class="relative pl-8 md:pl-10" id="evolution-timeline-container">
+                    <div class="absolute left-2 top-2 bottom-0 w-0.5 timeline-gradient"></div>
+
+                    </div>
+            </div>
+
+        </div>
+        
+        <div id="footer"></div>
+      </main>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        // --- DYNAMIC TIMELINE DATA ---
+        // Is array me data add karte raho, UI apne aap ban jayega
+        const evolutionData = [
+            {
+                year: "2026",
+                title: "The New Era",
+                date: "Jan 1, 2026",
+                status: "Current Phase",
+                color: "cyan", // cyan, green, slate
+                desc: "Official Launch of Sphare Codex & Sphare Co. Release of Orbit Language public beta version.",
+                icon: "fa-rocket"
+            },
+            {
+                year: "2025",
+                title: "Foundation Phase",
+                date: "Q3 - Q4 2025",
+                status: "Completed",
+                color: "slate",
+                desc: "Development of Smail Server architecture, Sphare Air Prototype testing, and Orbit syntax design finalization.",
+                icon: "fa-layer-group"
+            },
+            {
+                year: "Origin",
+                title: "Genesis",
+                date: "2024",
+                status: "Initialized",
+                color: "slate",
+                desc: "'Hello World'. The journey began. Conceptualization of the ecosystem.",
+                icon: "fa-code"
+            }
+        ];
+
+        function renderTimeline() {
+            const container = document.getElementById("evolution-timeline-container");
+            let html = "";
+
+            evolutionData.forEach((item, index) => {
+                // Color Logic
+                let dotColor = item.color === "cyan" ? "bg-[#00d2ff] shadow-[0_0_15px_#00d2ff]" : "bg-slate-700";
+                let borderColor = item.color === "cyan" ? "border-[#00d2ff]" : "border-slate-600";
+                let titleColor = item.color === "cyan" ? "text-white" : "text-slate-300";
+                let badgeClass = item.color === "cyan" 
+                    ? "bg-[#00d2ff]/10 text-[#00d2ff] border-[#00d2ff]/20" 
+                    : "bg-slate-800 text-slate-500 border-slate-700";
+                let activeGlow = item.color === "cyan" ? "animate-pulse" : "";
+
+                html += `
+                <div class="relative mb-12 last:mb-0 group">
+                    <div class="absolute -left-[39px] md:-left-[41px] top-0 w-8 h-8 rounded-full bg-[#0f172a] border-2 ${borderColor} flex items-center justify-center z-10 group-hover:scale-110 transition-transform duration-300">
+                        <div class="w-3 h-3 rounded-full ${dotColor} ${activeGlow}"></div>
+                    </div>
+
+                    <div class="bg-[#1e293b]/40 backdrop-blur-sm border border-[#334155] p-6 rounded-xl hover:bg-[#1e293b]/60 hover:border-[#00d2ff]/50 transition-all duration-300 relative group-hover:translate-x-1">
+                        
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+                            <div class="flex items-center gap-3">
+                                <h3 class="text-xl font-bold ${titleColor}">${item.year}: ${item.title}</h3>
+                                <span class="text-[10px] font-bold px-2 py-0.5 rounded border uppercase tracking-wider ${badgeClass}">
+                                    ${item.status}
+                                </span>
+                            </div>
+                            <span class="text-xs font-mono text-slate-500"><i class="fa-regular fa-calendar mr-1"></i> ${item.date}</span>
+                        </div>
+
+                        <p class="text-slate-400 leading-relaxed text-sm">
+                            ${item.desc}
+                        </p>
+                    </div>
+                </div>
+                `;
+            });
+
+            container.innerHTML += html;
+        }
+
+        // Render immediately
+        renderTimeline();
+    </script>
   </body>
 </html>

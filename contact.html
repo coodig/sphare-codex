@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact - Sphare Research Lab</title>
     <link rel="icon" type="image/x-icon" href="../images/logo.png" />
-    
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="../assets/css/style.css" />
     <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
     <script>
@@ -19,202 +25,328 @@
           extend: {
             colors: {
               sphare: {
-                dark: "#0f172a", darker: "#020617", card: "#1e293b",
-                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+                dark: "#0f172a",
+                darker: "#020617",
+                card: "#1e293b",
+                cyan: "#00d2ff",
+                blue: "#3a7bd5",
+                text: "#cbd5e1",
+                border: "#334155",
               },
             },
             fontFamily: { sans: ["Roboto", "sans-serif"] },
-            animation: { 
-              'fade-in': 'fadeIn 0.8s ease-out',
-              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-              'ping-slow': 'ping 2s cubic-bezier(0, 0, 0.2, 1) infinite',
+            animation: {
+              "fade-in": "fadeIn 0.8s ease-out",
+              "pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+              "ping-slow": "ping 2s cubic-bezier(0, 0, 0.2, 1) infinite",
             },
             keyframes: {
               fadeIn: {
-                '0%': { opacity: '0', transform: 'translateY(10px)' },
-                '100%': { opacity: '1', transform: 'translateY(0)' },
-              }
-            }
+                "0%": { opacity: "0", transform: "translateY(10px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+            },
           },
         },
       };
     </script>
-    
+
     <style>
-        .sci-fi-map {
-            filter: grayscale(100%) invert(92%) contrast(83%);
-            mix-blend-mode: luminosity;
-        }
-        /* Fix Layout Shift */
-        #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+      .sci-fi-map {
+        filter: grayscale(100%) invert(92%) contrast(83%);
+        mix-blend-mode: luminosity;
+      }
+      /* Fix Layout Shift */
+      #navbar:empty {
+        height: 4rem;
+        background-color: #020617;
+        border-bottom: 1px solid #334155;
+      }
     </style>
   </head>
 
-  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
-    
-    <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+  <body
+    class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden"
+  >
+    <div
+      id="navbar"
+      class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"
+    ></div>
 
     <div class="flex flex-1 overflow-hidden">
-      
       <!-- <div id="sidebar"></div> -->
 
       <main class="flex-1 overflow-y-auto relative px-4 py-6 sm:px-8 sm:py-10">
-        
-        <div class="hidden sm:block fixed top-20 right-20 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"></div>
-        <div class="hidden sm:block fixed bottom-10 left-40 w-72 h-72 bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none"></div>
+        <div
+          class="hidden sm:block fixed top-20 right-20 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none"
+        ></div>
+        <div
+          class="hidden sm:block fixed bottom-10 left-40 w-72 h-72 bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none"
+        ></div>
 
         <div class="max-w-6xl mx-auto animate-fade-in relative z-10 pb-10">
-            
-            <div class="mb-10 flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
-                <div>
-                    <h1 class="text-3xl md:text-4xl font-bold text-white mb-2 tracking-tight">
-                        Initialize <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500">Communication</span>
-                    </h1>
-                    <p class="text-slate-400 max-w-lg text-sm md:text-base">
-                        Connect with the research team. Report anomalies, request access, or propose collaborations.
-                    </p>
-                </div>
-                <div class="flex items-center gap-3 bg-[#0b1120] border border-[#334155] px-4 py-2 rounded-lg shadow-lg shadow-cyan-900/10 w-full md:w-auto justify-center md:justify-start">
-                    <div class="relative flex h-3 w-3">
-                      <span class="animate-ping-slow absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
-                    </div>
-                    <div class="text-xs font-mono">
-                        <span class="text-slate-400">UPLINK:</span> <span class="text-green-400 font-bold">STABLE</span>
-                    </div>
-                </div>
+          <div
+            class="mb-10 flex flex-col md:flex-row justify-between items-start md:items-end gap-6"
+          >
+            <div>
+              <h1
+                class="text-3xl md:text-4xl font-bold text-white mb-2 tracking-tight"
+              >
+                Initialize
+                <span
+                  class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500"
+                  >Communication</span
+                >
+              </h1>
+              <p class="text-slate-400 max-w-lg text-sm md:text-base">
+                Connect with the research team. Report anomalies, request
+                access, or propose collaborations.
+              </p>
             </div>
+            <div
+              class="flex items-center gap-3 bg-[#0b1120] border border-[#334155] px-4 py-2 rounded-lg shadow-lg shadow-cyan-900/10 w-full md:w-auto justify-center md:justify-start"
+            >
+              <div class="relative flex h-3 w-3">
+                <span
+                  class="animate-ping-slow absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"
+                ></span>
+                <span
+                  class="relative inline-flex rounded-full h-3 w-3 bg-green-500"
+                ></span>
+              </div>
+              <div class="text-xs font-mono">
+                <span class="text-slate-400">UPLINK:</span>
+                <span class="text-green-400 font-bold">STABLE</span>
+              </div>
+            </div>
+          </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-                
-                <div class="space-y-6 flex flex-col h-full">
-                    
-                    <div class="bg-[#1e293b]/80 backdrop-blur-sm p-6 rounded-2xl border border-[#334155] relative overflow-hidden group hover:border-[#00d2ff]/50 transition-colors flex-1 flex flex-col justify-center">
-                        <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-[#00d2ff]/10 to-transparent rounded-bl-3xl"></div>
-                        
-                        <h3 class="text-[#00d2ff] font-bold text-xs uppercase tracking-widest mb-8 flex items-center gap-2">
-                            <i class="fa-solid fa-satellite-dish"></i> Lab Data
-                        </h3>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <div class="space-y-6 flex flex-col h-full">
+              <div
+                class="bg-[#1e293b]/80 backdrop-blur-sm p-6 rounded-2xl border border-[#334155] relative overflow-hidden group hover:border-[#00d2ff]/50 transition-colors flex-1 flex flex-col justify-center"
+              >
+                <div
+                  class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-[#00d2ff]/10 to-transparent rounded-bl-3xl"
+                ></div>
 
-                        <div class="space-y-8">
-                            <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300">
-                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
-                                    <i class="fa-solid fa-envelope"></i>
-                                </div>
-                                <div class="overflow-hidden"> <p class="text-[10px] text-slate-500 uppercase font-bold">Direct Mail</p>
-                                    <p class="text-white text-sm font-mono tracking-wide break-all">contact@sphare.lab</p>
-                                </div>
-                            </div>
+                <h3
+                  class="text-[#00d2ff] font-bold text-xs uppercase tracking-widest mb-8 flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-satellite-dish"></i> Lab Data
+                </h3>
 
-                            <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-75">
-                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0">
-                                    <i class="fa-solid fa-map-location-dot"></i>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-slate-500 uppercase font-bold">Base Station</p>
-                                    <p class="text-white text-sm">Lucknow, UP, India</p>
-                                    <!-- <p class="text-xs text-[#00d2ff] mt-1 font-mono">Lat: 26.4499° N</p> -->
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-100">
-                                <div class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-green-400 group-hover:border-green-400 transition-colors shrink-0">
-                                    <i class="fa-solid fa-clock"></i>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-slate-500 uppercase font-bold">Active Window</p>
-                                    <p class="text-white text-sm">Mon - Fri</p>
-                                    <p class="text-xs text-green-400 mt-1 font-mono">10:00 - 22:00 IST</p>
-                                </div>
-                            </div>
-                        </div>
+                <div class="space-y-8">
+                  <div
+                    class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0"
+                    >
+                      <i class="fa-solid fa-envelope"></i>
                     </div>
+                    <div class="overflow-hidden">
+                      <p class="text-[10px] text-slate-500 uppercase font-bold">
+                        Direct Mail
+                      </p>
+                      <p
+                        class="text-white text-sm font-mono tracking-wide break-all"
+                      >
+                        contact@sphare.lab
+                      </p>
+                    </div>
+                  </div>
 
-                    <div class="bg-[#0b1120] rounded-2xl border border-[#334155] overflow-hidden relative group shrink-0">
-                        <div class="px-4 py-2 bg-[#020617] border-b border-[#334155] flex justify-between items-center">
-                            <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Tactical Feed</span>
-                            <div class="flex gap-1">
-                                <span class="text-[10px] text-red-500 font-mono font-bold animate-pulse">LIVE VIEW</span>
-                            </div>
-                        </div>
-                        
-                        <div class="h-44 w-full relative bg-slate-800">
-                            <div class="absolute inset-0 z-10 pointer-events-none opacity-20" 
-                                style="background-image: linear-gradient(#00d2ff 1px, transparent 1px), linear-gradient(90deg, #00d2ff 1px, transparent 1px); background-size: 20px 20px;">
-                            </div>
-                            
-                            <iframe 
+                  <div
+                    class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-75"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-[#00d2ff] group-hover:border-[#00d2ff] transition-colors shrink-0"
+                    >
+                      <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <div>
+                      <p class="text-[10px] text-slate-500 uppercase font-bold">
+                        Base Station
+                      </p>
+                      <p class="text-white text-sm">Lucknow, UP, India</p>
+                      <!-- <p class="text-xs text-[#00d2ff] mt-1 font-mono">Lat: 26.4499° N</p> -->
+                    </div>
+                  </div>
+
+                  <div
+                    class="flex items-start gap-4 group-hover:translate-x-1 transition-transform duration-300 delay-100"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-lg bg-[#0f172a] border border-[#334155] flex items-center justify-center text-slate-400 group-hover:text-green-400 group-hover:border-green-400 transition-colors shrink-0"
+                    >
+                      <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div>
+                      <p class="text-[10px] text-slate-500 uppercase font-bold">
+                        Active Window
+                      </p>
+                      <p class="text-white text-sm">Mon - Fri</p>
+                      <p class="text-xs text-green-400 mt-1 font-mono">
+                        10:00 - 22:00 IST
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="bg-[#0b1120] rounded-2xl border border-[#334155] overflow-hidden relative group shrink-0"
+              >
+                <div
+                  class="px-4 py-2 bg-[#020617] border-b border-[#334155] flex justify-between items-center"
+                >
+                  <span
+                    class="text-[10px] font-bold text-slate-500 uppercase tracking-widest"
+                    >Tactical Feed</span
+                  >
+                  <div class="flex gap-1">
+                    <span
+                      class="text-[10px] text-red-500 font-mono font-bold animate-pulse"
+                      >LIVE VIEW</span
+                    >
+                  </div>
+                </div>
+
+                <div class="h-44 w-full relative bg-slate-800">
+                  <div
+                    class="absolute inset-0 z-10 pointer-events-none opacity-20"
+                    style="
+                      background-image: linear-gradient(
+                          #00d2ff 1px,
+                          transparent 1px
+                        ),
+                        linear-gradient(90deg, #00d2ff 1px, transparent 1px);
+                      background-size: 20px 20px;
+                    "
+                  ></div>
+
+                  <!-- <iframe 
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114313.23927299066!2d80.26056627042597!3d26.44738590623696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c4770b127c46f%3A0x1778302a9fbe7b41!2sKanpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1703923456789!5m2!1sen!2sin" 
                                 class="w-full h-full border-0 sci-fi-map opacity-80 group-hover:opacity-100 transition-opacity duration-500" 
                                 allowfullscreen="" 
                                 loading="lazy" 
                                 referrerpolicy="no-referrer-when-downgrade">
-                            </iframe>
+                            </iframe> -->
 
-                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none">
-                                <div class="w-8 h-8 border border-[#00d2ff] rounded-full flex items-center justify-center animate-ping-slow"></div>
-                                <div class="w-2 h-2 bg-[#00d2ff] rounded-full absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-                            </div>
-                        </div>
-                    </div>
-
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113911.07904033107!2d80.85636049286828!3d26.848821990425964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd991f32b16b%3A0x93ccba8909978be7!2sLucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1705500000000!5m2!1sen!2sin"
+                    class="w-full h-full border-0 sci-fi-map opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  >
+                  </iframe>
+                  <div
+                    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none"
+                  >
+                    <div
+                      class="w-8 h-8 border border-[#00d2ff] rounded-full flex items-center justify-center animate-ping-slow"
+                    ></div>
+                    <div
+                      class="w-2 h-2 bg-[#00d2ff] rounded-full absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                    ></div>
+                  </div>
                 </div>
-
-                <div class="lg:col-span-2">
-                    <form class="bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] rounded-2xl p-6 md:p-8 space-y-6 shadow-2xl relative">
-                        <div class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#00d2ff] to-transparent opacity-50"></div>
-
-                        <div class="grid md:grid-cols-2 gap-6">
-                            <div class="space-y-2 group">
-                                <label class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors">Identity Name</label>
-                                <input type="text" placeholder="Enter full name" 
-                                    class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:bg-[#0f172a] transition-all duration-300">
-                            </div>
-                            <div class="space-y-2 group">
-                                <label class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors">Return Address</label>
-                                <input type="email" placeholder="dev@email.com" 
-                                    class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:bg-[#0f172a] transition-all duration-300">
-                            </div>
-                        </div>
-
-                        <div class="space-y-2 group">
-                            <label class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors">Protocol Type</label>
-                            <div class="relative">
-                                <select class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white appearance-none focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all cursor-pointer">
-                                    <option>General Inquiry</option>
-                                    <option>Sphare Air Support</option>
-                                    <option>Collaboration Request</option>
-                                    <option>Report a Bug</option>
-                                </select>
-                                <i class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 pointer-events-none"></i>
-                            </div>
-                        </div>
-
-                        <div class="space-y-2 group">
-                            <label class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors">Data Transmission</label>
-                            <textarea rows="5" placeholder="Type your message details here..." 
-                                class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:bg-[#0f172a] transition-all duration-300 resize-none font-mono text-sm"></textarea>
-                        </div>
-
-                        <button type="button" class="group relative w-full bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold py-4 rounded-lg transition-all duration-300 shadow-[0_0_20px_rgba(0,210,255,0.3)] hover:shadow-[0_0_30px_rgba(0,210,255,0.5)] overflow-hidden">
-                            <span class="relative z-10 flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-paper-plane group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform"></i> 
-                                TRANSMIT DATA
-                            </span>
-                            <div class="absolute inset-0 h-full w-full scale-0 rounded-lg transition-all duration-300 group-hover:scale-100 group-hover:bg-white/20"></div>
-                        </button>
-
-                    </form>
-                </div>
+              </div>
             </div>
-            
+
+            <div class="lg:col-span-2">
+              <form
+                class="bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] rounded-2xl p-6 md:p-8 space-y-6 shadow-2xl relative"
+              >
+                <div
+                  class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-[#00d2ff] to-transparent opacity-50"
+                ></div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="space-y-2 group">
+                    <label
+                      class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors"
+                      >Identity Name</label
+                    >
+                    <input
+                      type="text"
+                      placeholder="Enter full name"
+                      class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:bg-[#0f172a] transition-all duration-300"
+                    />
+                  </div>
+                  <div class="space-y-2 group">
+                    <label
+                      class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors"
+                      >Return Address</label
+                    >
+                    <input
+                      type="email"
+                      placeholder="dev@email.com"
+                      class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:bg-[#0f172a] transition-all duration-300"
+                    />
+                  </div>
+                </div>
+
+                <div class="space-y-2 group">
+                  <label
+                    class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors"
+                    >Protocol Type</label
+                  >
+                  <div class="relative">
+                    <select
+                      class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white appearance-none focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all cursor-pointer"
+                    >
+                      <option>General Inquiry</option>
+                      <option>Sphare Air Support</option>
+                      <option>Collaboration Request</option>
+                      <option>Report a Bug</option>
+                    </select>
+                    <i
+                      class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 pointer-events-none"
+                    ></i>
+                  </div>
+                </div>
+
+                <div class="space-y-2 group">
+                  <label
+                    class="text-xs font-bold text-slate-400 uppercase ml-1 group-focus-within:text-[#00d2ff] transition-colors"
+                    >Data Transmission</label
+                  >
+                  <textarea
+                    rows="5"
+                    placeholder="Type your message details here..."
+                    class="w-full bg-[#0b1120] border border-[#334155] rounded-lg px-4 py-3 text-white placeholder-slate-600 focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] focus:bg-[#0f172a] transition-all duration-300 resize-none font-mono text-sm"
+                  ></textarea>
+                </div>
+
+                <button
+                  type="button"
+                  class="group relative w-full bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold py-4 rounded-lg transition-all duration-300 shadow-[0_0_20px_rgba(0,210,255,0.3)] hover:shadow-[0_0_30px_rgba(0,210,255,0.5)] overflow-hidden"
+                >
+                  <span
+                    class="relative z-10 flex items-center justify-center gap-2"
+                  >
+                    <i
+                      class="fa-solid fa-paper-plane group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform"
+                    ></i>
+                    TRANSMIT DATA
+                  </span>
+                  <div
+                    class="absolute inset-0 h-full w-full scale-0 rounded-lg transition-all duration-300 group-hover:scale-100 group-hover:bg-white/20"
+                  ></div>
+                </button>
+              </form>
+            </div>
+          </div>
         </div>
         <div id="footer"></div>
       </main>
     </div>
 
     <script>
-      window.rootPath = "../"; 
+      window.rootPath = "../";
     </script>
     <script src="../assets/js/script.js"></script>
   </body>
