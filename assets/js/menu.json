@@ -183,5 +183,36 @@
                 "path": "sphare-research-lab/sphare-forum/readme.md"
             }
         ]
+    },
+    {
+        "title": "sphare-icons",
+        "type": "folder",
+        "children": [
+            {
+                "title": "01_Introduction.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-icons/01_Introduction.md"
+            },
+            {
+                "title": "02_Quick_Start.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-icons/02_Quick_Start.md"
+            },
+            {
+                "title": "03_Styling_and_Transforms.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-icons/03_Styling_and_Transforms.md"
+            },
+            {
+                "title": "04_Api_Reference.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-icons/04_Api_Reference.md"
+            },
+            {
+                "title": "05_Framework_Guides.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-icons/05_Framework_Guides.md"
+            }
+        ]
     }
 ]
