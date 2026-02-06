@@ -1,4 +1,5 @@
 const COMPONENTS = {
+  header: "components/header.html",
   navbar: "components/navbar.html",
   sidebar: "components/sidebar.html",
   footer: "components/footer.html",
@@ -28,7 +29,7 @@ async function initApp() {
 }
 
 async function loadAllComponents() {
-  const ids = ["navbar", "sidebar", "footer"];
+  const ids = ["header", "navbar", "sidebar", "footer"];
 
   const promises = ids.map(async (id) => {
     const response = await fetch(COMPONENTS[id]);
@@ -122,7 +123,7 @@ async function loadSidebarMenu() {
         (item) =>
           item.title.toLowerCase() === currentProject.toLowerCase() ||
           item.title === "readme.md" ||
-          item.title === "Readme.md"
+          item.title === "Readme.md",
       );
     }
 
@@ -273,17 +274,15 @@ function updateBreadcrumbs(project, path) {
   const container = document.getElementById("breadcrumb-container");
   if (!container) return;
 
-  const cleanPath = path.replace('.md', '');
-  
+  const cleanPath = path.replace(".md", "");
 
-  const parts = cleanPath.split('/');
+  const parts = cleanPath.split("/");
 
-
-  if (parts.length > 0 && parts[0] === 'sphare-research-lab') {
-      parts.shift(); 
+  if (parts.length > 0 && parts[0] === "sphare-research-lab") {
+    parts.shift();
   }
 
-  const fileName = parts.pop(); 
+  const fileName = parts.pop();
 
   let html = `
         <ol class="inline-flex items-center space-x-1 md:space-x-3">
@@ -294,10 +293,10 @@ function updateBreadcrumbs(project, path) {
                 </a>
             </li>`;
 
-  parts.forEach(folder => {
-      const cleanFolder = folder.replace(/-/g, " ").toUpperCase();
-      
-      html += `
+  parts.forEach((folder) => {
+    const cleanFolder = folder.replace(/-/g, " ").toUpperCase();
+
+    html += `
             <li>
                 <div class="flex items-center">
                     <i class="fa-solid fa-chevron-right text-slate-600 text-xs mx-2"></i>
@@ -331,7 +330,7 @@ function highlightActiveLink(path) {
   const cleanPath = decodeURIComponent(path);
 
   const activeLink = document.querySelector(
-    `.file-link[data-path="${cleanPath}"]`
+    `.file-link[data-path="${cleanPath}"]`,
   );
   if (activeLink) {
     activeLink.classList.remove("text-slate-400");
@@ -396,7 +395,7 @@ async function fetchGithubTechnologies() {
 
   try {
     const response = await fetch(
-      `https://api.github.com/users/${USERNAME}/repos`
+      `https://api.github.com/users/${USERNAME}/repos`,
     );
 
     if (!response.ok) throw new Error("github API Error");
