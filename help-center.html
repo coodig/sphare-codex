@@ -1,0 +1,262 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help Center - Sphare Codex</title>
+    
+    <link rel="icon" type="image/x-icon" href="images/logo.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+              },
+            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
+            animation: { 'fade-in-up': 'fadeInUp 0.6s ease-out forwards' },
+            keyframes: {
+                fadeInUp: {
+                    '0%': { opacity: '0', transform: 'translateY(20px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
+                }
+            }
+          },
+        },
+      };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <style>
+        /* Accordion Animation */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+        
+        details[open] summary ~ * { animation: sweep .3s ease-in-out; }
+        
+        @keyframes sweep {
+            0%    {opacity: 0; transform: translateY(-10px)}
+            100%  {opacity: 1; transform: translateY(0)}
+        }
+
+        /* Rotating Icon */
+        details[open] summary i.fa-chevron-down { transform: rotate(180deg); }
+    </style>
+  </head> -->
+
+  <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms & Protocols - Sphare Codex</title>
+    <link rel="icon" type="image/x-icon" href="../images/logo.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <!-- <link rel="stylesheet" href="../assets/css/sidebar.css" /> -->
+    <link rel="stylesheet" href="../assets/css/sphare-markdown.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sphare: {
+                dark: "#0f172a", darker: "#020617", card: "#1e293b",
+                cyan: "#00d2ff", blue: "#3a7bd5", text: "#cbd5e1", border: "#334155",
+              },
+            },
+            fontFamily: { sans: ["Roboto", "sans-serif"] },
+            animation: { 
+                'fade-in-up': 'fadeInUp 0.5s ease-out forwards',
+                'pulse-slow': 'pulse 3s infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      };
+    </script>
+    
+    <style>
+        #navbar:empty { height: 4rem; background-color: #020617; border-bottom: 1px solid #334155; }
+        
+        /* CRT Scanline Effect */
+        .scanline {
+            background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1));
+            background-size: 100% 4px;
+            position: fixed;
+            pointer-events: none;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: 40;
+            opacity: 0.3;
+        }
+
+        /* Staggered Animation Delay for Cards */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+        .delay-500 { animation-delay: 500ms; }
+        
+        html { scroll-behavior: smooth; }
+        details[open] summary i.fa-chevron-down { transform: rotate(180deg); }
+    </style>
+  </head>
+  <body class="bg-sphare-dark text-sphare-text font-sans h-screen flex flex-col overflow-hidden">
+     <div id="navbar" class="h-16 bg-[#020617] border-b border-[#334155] w-full shrink-0 z-50"></div>
+    <!-- <div class="scanline"></div> -->
+
+    <div class="flex flex-1 overflow-hidden">
+      
+      <main class="flex-1 overflow-y-auto relative px-4 py-8 sm:px-8 sm:py-10 scroll-smooth">
+        
+        <div class="fixed top-20 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-[#00d2ff]/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto pb-20 relative z-10">
+            
+            <div class="text-center mb-16 animate-fade-in-up">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00d2ff]/10 border border-[#00d2ff]/20 text-[#00d2ff] text-xs font-bold uppercase tracking-widest mb-6">
+                    <span class="w-2 h-2 rounded-full bg-[#00d2ff] animate-pulse"></span>
+                    Support Protocols Online
+                </div>
+                
+                <h1 class="text-3xl md:text-5xl font-bold text-white tracking-tight mb-4">
+                    How can we assist <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#00d2ff] to-blue-500">System Operations?</span>
+                </h1>
+                
+                <p class="text-slate-400 max-w-2xl mx-auto text-lg mb-8">
+                    Search the knowledge base for Orbit syntax, hardware integration guides, or system troubleshooting.
+                </p>
+
+                <div class="max-w-xl mx-auto relative group">
+                    <input type="text" placeholder="Describe your issue (e.g., 'Orbit compiler error 404')..." 
+                        class="w-full bg-[#0b1120] border border-[#334155] text-white rounded-xl py-4 pl-12 pr-4 shadow-2xl focus:outline-none focus:border-[#00d2ff] focus:ring-1 focus:ring-[#00d2ff] transition-all">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-[#00d2ff] transition-colors"></i>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20 animate-fade-in-up" style="animation-delay: 0.1s;">
+                <a href="docs.html?project=Orbit" class="group bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-2xl hover:bg-[#1e293b] hover:border-[#00d2ff]/50 transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-lg bg-purple-900/20 text-purple-400 flex items-center justify-center text-xl mb-4 border border-purple-500/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Orbit Language</h3>
+                    <p class="text-sm text-slate-400">Syntax errors, compiler flags, and memory management guides.</p>
+                </a>
+
+                <a href="docs.html?project=sphare-air" class="group bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-2xl hover:bg-[#1e293b] hover:border-[#00d2ff]/50 transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-lg bg-blue-900/20 text-blue-400 flex items-center justify-center text-xl mb-4 border border-blue-500/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-hand"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Sphare Air</h3>
+                    <p class="text-sm text-slate-400">Webcam calibration, gesture mapping, and lighting setup.</p>
+                </a>
+
+                <a href="#billing" class="group bg-[#1e293b]/40 backdrop-blur border border-[#334155] p-6 rounded-2xl hover:bg-[#1e293b] hover:border-[#00d2ff]/50 transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-lg bg-green-900/20 text-green-400 flex items-center justify-center text-xl mb-4 border border-green-500/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-key"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-lg mb-2">Access & Keys</h3>
+                    <p class="text-sm text-slate-400">API keys, contributor permissions, and account security.</p>
+                </a>
+            </div>
+
+            <div class="mb-20 animate-fade-in-up" style="animation-delay: 0.2s;">
+                <h2 class="text-2xl font-bold text-white mb-8 border-l-4 border-[#00d2ff] pl-4">Frequently Asked Questions</h2>
+                
+                <div class="space-y-4">
+                    <details class="group bg-[#0b1120] border border-[#334155] rounded-xl overflow-hidden open:border-[#00d2ff]/50 transition-colors">
+                        <summary class="flex items-center justify-between p-5 cursor-pointer hover:bg-[#1e293b] transition-colors select-none">
+                            <span class="font-medium text-slate-200">How do I install the Orbit Compiler on Linux?</span>
+                            <i class="fa-solid fa-chevron-down text-slate-500 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-5 text-slate-400 text-sm leading-relaxed border-t border-[#334155] mt-2 bg-[#1e293b]/20">
+                            You can clone the source from the <span class="text-[#00d2ff] font-mono">/compiler</span> directory. Run <code>./install.sh</code> in your terminal. Ensure you have GCC v9+ installed.
+                        </div>
+                    </details>
+
+                    <details class="group bg-[#0b1120] border border-[#334155] rounded-xl overflow-hidden open:border-[#00d2ff]/50 transition-colors">
+                        <summary class="flex items-center justify-between p-5 cursor-pointer hover:bg-[#1e293b] transition-colors select-none">
+                            <span class="font-medium text-slate-200">Why is Sphare Air not detecting my hand?</span>
+                            <i class="fa-solid fa-chevron-down text-slate-500 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-5 text-slate-400 text-sm leading-relaxed border-t border-[#334155] mt-2 bg-[#1e293b]/20">
+                            1. Ensure your room has good lighting.<br>
+                            2. Background should be static (non-moving).<br>
+                            3. Run the calibration script: <code>python calibrate.py --reset</code>.
+                        </div>
+                    </details>
+
+                    <details class="group bg-[#0b1120] border border-[#334155] rounded-xl overflow-hidden open:border-[#00d2ff]/50 transition-colors">
+                        <summary class="flex items-center justify-between p-5 cursor-pointer hover:bg-[#1e293b] transition-colors select-none">
+                            <span class="font-medium text-slate-200">Is Orbit Language open-source?</span>
+                            <i class="fa-solid fa-chevron-down text-slate-500 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-5 text-slate-400 text-sm leading-relaxed border-t border-[#334155] mt-2 bg-[#1e293b]/20">
+                            Yes, the core compiler is open-source under the MIT License. However, some proprietary modules (like Neural-Link integration) remain closed beta.
+                        </div>
+                    </details>
+
+                    <details class="group bg-[#0b1120] border border-[#334155] rounded-xl overflow-hidden open:border-[#00d2ff]/50 transition-colors">
+                        <summary class="flex items-center justify-between p-5 cursor-pointer hover:bg-[#1e293b] transition-colors select-none">
+                            <span class="font-medium text-slate-200">How to report a security vulnerability?</span>
+                            <i class="fa-solid fa-chevron-down text-slate-500 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-5 text-slate-400 text-sm leading-relaxed border-t border-[#334155] mt-2 bg-[#1e293b]/20">
+                            Please do not open a public issue. Email details immediately to <span class="text-[#00d2ff]">security@sphare.lab</span>. We offer bounties for valid critical bugs.
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-[#0b1120] to-[#1e293b] border border-[#334155] rounded-2xl p-8 md:p-12 text-center animate-fade-in-up relative overflow-hidden" style="animation-delay: 0.3s;">
+                <div class="absolute -right-10 -top-10 w-40 h-40 bg-[#00d2ff]/10 rounded-full blur-2xl"></div>
+
+                <div class="relative z-10">
+                    <h2 class="text-2xl font-bold text-white mb-3">Still facing anomalies?</h2>
+                    <p class="text-slate-400 mb-8 max-w-xl mx-auto">
+                        Our research team is available for critical system failures. Submit a detailed log report.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold rounded-lg transition-all shadow-[0_0_20px_rgba(0,210,255,0.3)] hover:shadow-[0_0_30px_rgba(0,210,255,0.5)]">
+                            <i class="fa-solid fa-ticket"></i> Open Support Ticket
+                        </a>
+                        <a href="https://github.com/coodig" target="_blank" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#0f172a] hover:bg-[#1e293b] border border-[#334155] text-slate-300 font-medium rounded-lg transition-all">
+                            <i class="fa-brands fa-github"></i> View Issues
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="footer"></div>
+        
+      </main>
+    </div>
+
+    <script>
+      // Adjust this based on where you save the file
+      window.rootPath = ""; 
+    </script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

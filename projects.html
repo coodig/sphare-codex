@@ -335,7 +335,6 @@
                 </a>
 
             </div>
-            ```
         </div>
 
         <div id="footer"></div>
@@ -354,7 +353,6 @@
       });
       scrollElement.addEventListener('scroll', function() { AOS.refresh(); });
 
-      // SEARCH FILTER LOGIC
       const searchInput = document.getElementById('project-search');
       const projectCards = document.querySelectorAll('.project-card');
 
@@ -365,7 +363,6 @@
             const name = card.getAttribute('data-name').toLowerCase();
             if (name.includes(term)) {
                 card.style.display = "block";
-                // Animation reset
                 card.classList.add("aos-animate");
             } else {
                 card.style.display = "none";
