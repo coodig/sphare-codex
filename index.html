@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -8,7 +8,10 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <link rel="stylesheet" href="assets/css/style.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="assets/css/sidebar.css" />
     <link rel="stylesheet" href="assets/css/sphare-markdown.css" />
     <link
@@ -16,7 +19,10 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
     <script>
@@ -25,8 +31,8 @@
           extend: {
             colors: {
               sphare: {
-                dark: "#0f172a" /* Main Background */,
-                darker: "#020617" /* Sidebar/Nav Background */,
+                dark: "#0f172a",
+                darker: "#020617",
                 card: "#1e293b" /* Card Background */,
                 cyan: "#00d2ff" /* Brand Cyan */,
                 blue: "#3a7bd5" /* Brand Blue */,
@@ -34,10 +40,10 @@
                 border: "#334155" /* Border Color */,
               },
             },
-              fontFamily: { 
-                sans: ["Roboto", "sans-serif"],
-                rounded: ["'Arial Rounded MT Bold'","'Nunito'","sans-serif"]
-             },
+            fontFamily: {
+              sans: ["Roboto", "sans-serif"],
+              rounded: ["'Arial Rounded MT Bold'", "'Nunito'", "sans-serif"],
+            },
           },
         },
       };
@@ -49,13 +55,10 @@
   >
     <div id="navbar"></div>
     <div class="flex flex-1 overflow-hidden">
-      <!-- <div id="sidebar" class="h-screen"></div> -->
-      <!-- <main class="flex-1 overflow-y-auto p-12 relative"> -->
       <main
         id="main-scroll-container"
         class="flex-1 overflow-y-auto relative px-6 py-8 sm:px-8 sm:py-10 md:px-10 md:py-10 lg:px-12 lg:py-12 relative"
       >
-        <!-- <div id="content-viewer" class="markdown-body sphare-markdown"> -->
         <div class="max-w-6xl mx-auto space-y-12 animate-fade-in pb-10">
           <div
             class="relative rounded-2xl bg-[#1e293b] border border-[#334155] overflow-hidden p-8 md:p-12 text-center shadow-2xl shadow-cyan-900/10"
@@ -95,12 +98,6 @@
               </p>
 
               <div class="flex flex-wrap justify-center gap-4">
-                <!-- <a
-                  href="sphare-research-lab/sphare-air/roadmap.md"
-                  class="bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold py-3 px-8 rounded-lg transition-all transform hover:scale-105 shadow-lg shadow-cyan-500/20 flex items-center gap-2"
-                >
-                  <i class="fa-solid fa-rocket"></i> Launch Roadmap
-                </a> -->
                 <a
                   href="explore.html"
                   class="bg-[#0f172a] hover:bg-[#1e293b] text-slate-300 border border-[#334155] hover:border-[#00d2ff] font-medium py-3 px-10 rounded-lg transition-all flex items-center gap-2"
@@ -111,125 +108,71 @@
             </div>
           </div>
 
-          <!-- <div>
-            <h2
-              class="text-xl font-bold text-white mb-6 border-l-4 border-[#00d2ff] pl-3"
-            >
-              Active Protocols
-            </h2>
-            <div class="grid md:grid-cols-3 gap-6">
-              <a
-                href="sphare-research-lab/sphare-air/roadmap.md"
-                class="group block h-full"
+          <div
+            class="grid md:grid-cols-2 gap-12 items-center mb-24"
+            data-aos="fade-up"
+          >
+            <div class="relative group">
+              <div
+                class="absolute -inset-1 bg-gradient-to-r from-[#00d2ff] to-purple-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"
+              ></div>
+              <div
+                class="relative rounded-2xl overflow-hidden border border-[#334155]"
               >
+                <img
+                  src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop"
+                  alt="Cyberpunk Lab"
+                  class="w-full h-80 object-cover hover:scale-105 transition-transform duration-700"
+                />
                 <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
+                  class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-[#020617] to-transparent"
                 >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i class="fa-solid fa-hand text-6xl text-[#00d2ff]"></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-[#00d2ff]"
-                  >
-                    <i class="fa-solid fa-camera text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-[#00d2ff] transition-colors"
-                  >
-                    Sphare Air
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Touchless gesture control system using Computer Vision. "No
-                    sensors, just a camera."
+                  <p class="text-xs font-mono text-[#00d2ff]">
+                    SYSTEM_ARCH_V2.0
                   </p>
-                  <div
-                    class="mt-4 flex items-center text-xs text-[#00d2ff] font-medium"
-                  >
-                    <span>View Progress</span>
-                    <i
-                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
-                    ></i>
-                  </div>
                 </div>
-              </a>
-
-              <a
-                href="sphare-research-lab/orbit/roadmap.md"
-                class="group block h-full"
-              >
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i class="fa-solid fa-globe text-6xl text-purple-400"></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-400"
-                  >
-                    <i class="fa-solid fa-code text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors"
-                  >
-                    Orbit Lang
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    A custom programming language built for the ecosystem.
-                    Features English & Hindi keywords.
-                  </p>
-                  <div
-                    class="mt-4 flex items-center text-xs text-purple-400 font-medium"
-                  >
-                    <span>Read Docs</span>
-                    <i
-                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
-                    ></i>
-                  </div>
-                </div>
-              </a>
-
-              <a
-                href="sphare-research-lab/smail/roadmap.md"
-                class="group block h-full"
-              >
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-[#00d2ff] transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i class="fa-solid fa-server text-6xl text-green-400"></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-400"
-                  >
-                    <i class="fa-solid fa-envelope text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors"
-                  >
-                    Smail Server
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Communication infrastructure and backend server protocols
-                    for Sphare Connect.
-                  </p>
-                  <div
-                    class="mt-4 flex items-center text-xs text-green-400 font-medium"
-                  >
-                    <span>Check Specs</span>
-                    <i
-                      class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"
-                    ></i>
-                  </div>
-                </div>
-              </a>
+              </div>
             </div>
-          </div> -->
+
+            <div class="space-y-6">
+              <h2
+                class="text-3xl md:text-4xl font-bold text-white leading-tight"
+              >
+                Forging the bridge between
+                <span class="text-[#00d2ff]">Neural Intent</span> and Digital
+                Execution.
+              </h2>
+              <p class="text-slate-400 leading-relaxed">
+                Sphare Codex isn't just a library; it's the central nervous
+                system. From
+                <span class="text-white font-medium"
+                  >Touchless Interfaces (Air)</span
+                >
+                to
+                <span class="text-white font-medium"
+                  >Human-Readable Compilation (Orbit)</span
+                >, we are rewriting the protocols of interaction.
+              </p>
+
+              <div class="grid grid-cols-2 gap-4 pt-4">
+                <div
+                  class="p-4 bg-[#1e293b]/50 rounded-lg border-l-2 border-[#00d2ff]"
+                >
+                  <h4 class="text-white font-bold mb-1">Low Latency</h4>
+                  <p class="text-xs text-slate-500">Optimized C++ Core</p>
+                </div>
+                <div
+                  class="p-4 bg-[#1e293b]/50 rounded-lg border-l-2 border-purple-500"
+                >
+                  <h4 class="text-white font-bold mb-1">Secure Nodes</h4>
+                  <p class="text-xs text-slate-500">
+                    Encrypted Smail Protocols
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="mb-16">
             <div
               class="flex justify-between items-end mb-6"
@@ -369,205 +312,167 @@
             </div>
           </div>
 
-          <!-- <div class="mb-16">
-            <div class="flex justify-between items-end mb-6">
-              <h2
-                class="text-xl font-bold text-white border-l-4 border-yellow-500 pl-3"
-              >
-                Developer Tools
+          <div class="mb-24">
+            <div class="text-center mb-10" data-aos="fade-up">
+              <h2 class="text-3xl font-bold text-white mb-2">
+                Research Sectors
               </h2>
-              <a
-                href="pages/docs.html?category=devtools"
-                class="text-xs font-bold text-yellow-500 hover:text-white transition-colors flex items-center gap-2 uppercase tracking-wider"
+              <p class="text-slate-400">
+                Deep dive into our core architectural pillars.
+              </p>
+            </div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-6 h-[600px] md:h-[500px]"
+            >
+              <div
+                class="md:col-span-2 md:row-span-2 relative group rounded-2xl overflow-hidden border border-[#334155]"
+                data-aos="zoom-in"
               >
-                View All <i class="fa-solid fa-arrow-right"></i>
-              </a>
+                <img
+                  src="https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?q=80&w=1974&auto=format&fit=crop"
+                  class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-500"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-[#020617] via-[#020617]/50 to-transparent"
+                ></div>
+                <div class="absolute bottom-6 left-6 max-w-md">
+                  <div
+                    class="inline-block px-2 py-1 bg-purple-500/20 text-purple-400 text-xs font-bold rounded mb-2 border border-purple-500/30"
+                  >
+                    COMPILER DESIGN
+                  </div>
+                  <h3 class="text-2xl font-bold text-white mb-2">
+                    Orbit Architecture
+                  </h3>
+                  <p class="text-slate-300 text-sm">
+                    Exploring syntax parsing and memory allocation in our
+                    Hinglish-based language ecosystem.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="relative group rounded-2xl overflow-hidden border border-[#334155]"
+                data-aos="fade-left"
+                data-aos-delay="100"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?q=80&w=2070&auto=format&fit=crop"
+                  class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 transition-transform duration-700"
+                />
+                <div class="absolute bottom-4 left-4">
+                  <h3
+                    class="text-lg font-bold text-white flex items-center gap-2"
+                  >
+                    <i class="fa-solid fa-eye text-[#00d2ff]"></i> Computer
+                    Vision
+                  </h3>
+                </div>
+              </div>
+
+              <div
+                class="relative group rounded-2xl overflow-hidden border border-[#334155]"
+                data-aos="fade-left"
+                data-aos-delay="200"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1470&auto=format&fit=crop"
+                  class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 transition-transform duration-700"
+                />
+                <div class="absolute bottom-4 left-4">
+                  <h3
+                    class="text-lg font-bold text-white flex items-center gap-2"
+                  >
+                    <i class="fa-solid fa-network-wired text-green-400"></i> IoT
+                    & Networks
+                  </h3>
+                </div>
+              </div>
             </div>
+          </div>
 
-            <div class="grid md:grid-cols-3 gap-6">
-              <a href="#" class="group block h-full">
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-yellow-500 transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i
-                      class="fa-solid fa-laptop-code text-6xl text-yellow-500"
-                    ></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-yellow-900/30 rounded-lg flex items-center justify-center mb-4 text-yellow-500"
-                  >
-                    <i class="fa-solid fa-terminal text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-yellow-500 transition-colors"
-                  >
-                    Sphare Forge
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Lightweight IDE designed specifically for Orbit Language
-                    with syntax highlighting.
-                  </p>
-                </div>
-              </a>
-
-              <a href="#" class="group block h-full">
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-cyan-400 transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i class="fa-solid fa-database text-6xl text-cyan-400"></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-cyan-900/30 rounded-lg flex items-center justify-center mb-4 text-cyan-400"
-                  >
-                    <i class="fa-solid fa-hard-drive text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors"
-                  >
-                    Sphare DB
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Custom NoSQL database engine optimized for local storage and
-                    fast indexing.
-                  </p>
-                </div>
-              </a>
-
-              <a href="#" class="group block h-full">
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-emerald-500 transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i
-                      class="fa-solid fa-microchip text-6xl text-emerald-500"
-                    ></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-emerald-900/30 rounded-lg flex items-center justify-center mb-4 text-emerald-500"
-                  >
-                    <i class="fa-solid fa-binary text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-emerald-500 transition-colors"
-                  >
-                    Hex Viewer
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Low-level binary inspection tool for memory analysis and
-                    reverse engineering.
-                  </p>
-                </div>
-              </a>
-            </div>
-          </div> -->
-
-          <!-- <div class="mb-16">
-            <div class="flex justify-between items-end mb-6">
+          <div class="mb-24 grid md:grid-cols-2 gap-12" data-aos="fade-up">
+            <div>
               <h2
-                class="text-xl font-bold text-white border-l-4 border-red-500 pl-3"
+                class="text-2xl font-bold text-white mb-6 flex items-center gap-2"
               >
-                System Utilities
+                <span class="w-1 h-6 bg-[#00d2ff] rounded"></span>
+                System Logs
               </h2>
-              <a
-                href="pages/docs.html?category=sysutils"
-                class="text-xs font-bold text-red-500 hover:text-white transition-colors flex items-center gap-2 uppercase tracking-wider"
-              >
-                View All <i class="fa-solid fa-arrow-right"></i>
-              </a>
+              <div class="space-y-6">
+                <div class="flex gap-4 group">
+                  <div class="flex flex-col items-center">
+                    <div
+                      class="w-2 h-2 rounded-full bg-[#00d2ff] ring-4 ring-[#00d2ff]/20"
+                    ></div>
+                    <div class="w-0.5 h-full bg-[#334155] my-1"></div>
+                  </div>
+                  <div class="pb-6">
+                    <span class="text-xs font-mono text-slate-500"
+                      >FEB 2026</span
+                    >
+                    <h4
+                      class="text-white font-bold group-hover:text-[#00d2ff] transition-colors"
+                    >
+                      Orbit Compiler v0.3 Patch
+                    </h4>
+                    <p class="text-sm text-slate-400 mt-1">
+                      Improved syntax highlighting and fixed memory leak in
+                      'loop' construct.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4 group">
+                  <div class="flex flex-col items-center">
+                    <div class="w-2 h-2 rounded-full bg-slate-600"></div>
+                    <div class="w-0.5 h-full bg-[#334155] my-1"></div>
+                  </div>
+                  <div class="pb-6">
+                    <span class="text-xs font-mono text-slate-500"
+                      >JAN 2026</span
+                    >
+                    <h4
+                      class="text-white font-bold group-hover:text-[#00d2ff] transition-colors"
+                    >
+                      Sphare Air Calibration
+                    </h4>
+                    <p class="text-sm text-slate-400 mt-1">
+                      Enhanced hand-tracking accuracy in low-light environments.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-6">
-              <a href="#" class="group block h-full">
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-red-500 transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i class="fa-solid fa-chart-line text-6xl text-red-500"></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-red-900/30 rounded-lg flex items-center justify-center mb-4 text-red-500"
-                  >
-                    <i class="fa-solid fa-heart-pulse text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors"
-                  >
-                    Task Manager
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Advanced process killer and system resource monitor with
-                    suspend/freeze capability.
-                  </p>
-                </div>
-              </a>
-
-              <a href="#" class="group block h-full">
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-pink-500 transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i
-                      class="fa-solid fa-shield-halved text-6xl text-pink-500"
-                    ></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-pink-900/30 rounded-lg flex items-center justify-center mb-4 text-pink-500"
-                  >
-                    <i class="fa-solid fa-lock text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-pink-500 transition-colors"
-                  >
-                    Sphare Locker
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    AES-256 bit file encryption system. Protects sensitive data
-                    with custom keys.
-                  </p>
-                </div>
-              </a>
-
-              <a href="#" class="group block h-full">
-                <div
-                  class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 h-full hover:border-indigo-500 transition-all hover:-translate-y-1 relative overflow-hidden"
-                >
-                  <div
-                    class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"
-                  >
-                    <i
-                      class="fa-solid fa-network-wired text-6xl text-indigo-500"
-                    ></i>
-                  </div>
-                  <div
-                    class="w-12 h-12 bg-indigo-900/30 rounded-lg flex items-center justify-center mb-4 text-indigo-500"
-                  >
-                    <i class="fa-solid fa-user-secret text-xl"></i>
-                  </div>
-                  <h3
-                    class="text-xl font-bold text-white mb-2 group-hover:text-indigo-500 transition-colors"
-                  >
-                    Sphare Tunnel
-                  </h3>
-                  <p class="text-sm text-slate-400">
-                    Custom VPN and Proxy server for encrypted network traffic
-                    routing.
-                  </p>
-                </div>
-              </a>
+            <div
+              class="bg-[#0b1120] border border-[#334155] rounded-xl p-6 font-mono text-xs overflow-hidden relative"
+            >
+              <div
+                class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-green-500 to-transparent"
+              ></div>
+              <div class="space-y-2 opacity-80">
+                <p class="text-green-400">> Initializing Sphare Core...</p>
+                <p class="text-slate-300">
+                  > Loading Modules: [Orbit, Air, Smail]
+                </p>
+                <p class="text-slate-300">
+                  > Connection established: 192.168.x.x
+                </p>
+                <p class="text-yellow-400">
+                  > Warning: Experimental build detected.
+                </p>
+                <p class="text-blue-400">
+                  > Fetching latest documentation from Github...
+                </p>
+                <p class="text-green-400 animate-pulse">
+                  > System Online. Waiting for input_
+                </p>
+              </div>
             </div>
-          </div> -->
+          </div>
+
           <div class="max-w-6xl mx-auto">
             <div
               class="grid grid-cols-2 md:grid-cols-4 gap-8 bg-[#1e293b]/60 backdrop-blur-md border border-[#334155] p-10 rounded-2xl shadow-2xl relative overflow-hidden group"
@@ -580,7 +485,7 @@
               ></div>
 
               <div
-                class="text-center space-y-2  border-[#334155] last:border-0 border-opacity-50"
+                class="text-center space-y-2 border-[#334155] last:border-0 border-opacity-50"
               >
                 <div
                   class="text-4xl md:text-5xl font-bold text-white flex justify-center items-center gap-1"
@@ -647,7 +552,162 @@
             </div>
           </div>
 
-          <div
+          <!-- <div
+            class="border-t border-[#334155] pt-12 pb-12"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <p
+              class="text-center text-xs font-bold text-slate-500 uppercase tracking-widest mb-10"
+            >
+              Engineered with Advanced Tech Stack
+            </p>
+
+            <div class="max-w-5xl mx-auto px-6">
+              <div
+                class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-y-8 gap-x-4 justify-items-center"
+              >
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-blue-500 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-solid fa-microchip text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">C++</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-yellow-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-python text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Python</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-red-500 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-java text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Java</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-yellow-300 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-js text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">JavaScript</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-indigo-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-php text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">PHP</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-red-600 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-laravel text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Laravel</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-cyan-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-react text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">React</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-green-500 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-node text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Node.js</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-green-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-solid fa-leaf text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Spring Boot</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-green-700 transition-colors group cursor-default"
+                >
+                  <div
+                    class="font-bold text-xl border-2 border-current rounded px-1 group-hover:scale-110 transition-transform"
+                  >
+                    dj
+                  </div>
+                  <span class="font-bold text-sm">Django</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-green-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-android text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Android</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-blue-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-solid fa-mobile-screen text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Flutter</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-purple-400 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-solid fa-bolt text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">Vite</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-green-300 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-solid fa-eye text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">OpenCV</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-3 text-slate-400 hover:text-orange-500 transition-colors group cursor-default"
+                >
+                  <i
+                    class="fa-brands fa-html5 text-2xl group-hover:scale-110 transition-transform"
+                  ></i>
+                  <span class="font-bold text-sm">HTML5</span>
+                </div>
+              </div>
+            </div>
+          </div> -->
+          <!-- <div
+
             class="border-t border-[#334155] pt-8"
             data-aos="fade-up"
             data-aos-delay="400"
@@ -686,8 +746,599 @@
                 <span class="font-bold">HTML5</span>
               </div>
             </div>
+          </div> -->
+
+          <div
+            class="border-t border-[#334155] bg-[#0b1120]/50"
+            data-aos="fade-up"
+          >
+            <div class="max-w-6xl mx-auto px-6 py-16">
+              <div class="text-center mb-12">
+                <h2 class="text-2xl font-bold text-white mb-2">
+                  Technological Architecture
+                </h2>
+                <p class="text-slate-400 text-sm">
+                  The libraries and engines powering the ecosystem.
+                </p>
+              </div>
+
+              <div class="grid gap-8">
+                <div
+                  class="bg-[#1e293b]/40 border border-[#334155] rounded-xl p-6 relative overflow-hidden group hover:border-[#00d2ff]/30 transition-all"
+                >
+                  <div
+                    class="absolute top-0 left-0 w-1 h-full bg-blue-500"
+                  ></div>
+                  <h3
+                    class="text-xs font-bold text-blue-400 uppercase tracking-widest mb-6 flex items-center gap-2"
+                  >
+                    <i class="fa-solid fa-code"></i> Core Languages
+                  </h3>
+
+                  <div class="flex flex-wrap gap-4">
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-blue-500 hover:shadow-[0_0_10px_rgba(59,130,246,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-solid fa-microchip text-blue-500"></i>
+                      <span class="font-semibold text-sm">C++</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-yellow-500 hover:shadow-[0_0_10px_rgba(234,179,8,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-python text-yellow-400"></i>
+                      <span class="font-semibold text-sm">Python</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-red-500 hover:shadow-[0_0_10px_rgba(239,68,68,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-java text-red-500"></i>
+                      <span class="font-semibold text-sm">Java</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-yellow-300 hover:shadow-[0_0_10px_rgba(253,224,71,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-js text-yellow-300"></i>
+                      <span class="font-semibold text-sm">JavaScript</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-indigo-400 hover:shadow-[0_0_10px_rgba(129,140,248,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-php text-indigo-400 text-lg"></i>
+                      <span class="font-semibold text-sm">PHP</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-[#1e293b]/40 border border-[#334155] rounded-xl p-6 relative overflow-hidden group hover:border-[#00d2ff]/30 transition-all"
+                >
+                  <div
+                    class="absolute top-0 left-0 w-1 h-full bg-purple-500"
+                  ></div>
+                  <h3
+                    class="text-xs font-bold text-purple-400 uppercase tracking-widest mb-6 flex items-center gap-2"
+                  >
+                    <i class="fa-solid fa-layer-group"></i> Frameworks
+                  </h3>
+
+                  <div class="flex flex-wrap gap-4">
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-red-600 hover:shadow-[0_0_10px_rgba(220,38,38,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-laravel text-red-600"></i>
+                      <span class="font-semibold text-sm">Laravel</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-cyan-400 hover:shadow-[0_0_10px_rgba(34,211,238,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-react text-cyan-400"></i>
+                      <span class="font-semibold text-sm">React (MERN)</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-green-500 hover:shadow-[0_0_10px_rgba(34,197,94,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-node text-green-500"></i>
+                      <span class="font-semibold text-sm">Node.js</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-green-400 hover:shadow-[0_0_10px_rgba(74,222,128,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-solid fa-leaf text-green-400"></i>
+                      <span class="font-semibold text-sm">Spring Boot</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-green-700 hover:shadow-[0_0_10px_rgba(21,128,61,0.2)] transition-all cursor-default"
+                    >
+                      <span
+                        class="font-bold text-green-700 border border-green-700 rounded px-1 text-xs"
+                        >dj</span
+                      >
+                      <span class="font-semibold text-sm">Django</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-[#1e293b]/40 border border-[#334155] rounded-xl p-6 relative overflow-hidden group hover:border-[#00d2ff]/30 transition-all"
+                >
+                  <div
+                    class="absolute top-0 left-0 w-1 h-full bg-green-500"
+                  ></div>
+                  <h3
+                    class="text-xs font-bold text-green-400 uppercase tracking-widest mb-6 flex items-center gap-2"
+                  >
+                    <i class="fa-solid fa-toolbox"></i> Platforms & Tools
+                  </h3>
+
+                  <div class="flex flex-wrap gap-4">
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-green-400 hover:shadow-[0_0_10px_rgba(74,222,128,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-android text-green-400"></i>
+                      <span class="font-semibold text-sm">Android</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-blue-400 hover:shadow-[0_0_10px_rgba(96,165,250,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-solid fa-mobile-screen text-blue-400"></i>
+                      <span class="font-semibold text-sm">Flutter</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-purple-400 hover:shadow-[0_0_10px_rgba(192,132,252,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-solid fa-bolt text-purple-400"></i>
+                      <span class="font-semibold text-sm">Vite</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-green-300 hover:shadow-[0_0_10px_rgba(134,239,172,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-solid fa-eye text-green-300"></i>
+                      <span class="font-semibold text-sm">OpenCV</span>
+                    </div>
+                    <div
+                      class="flex items-center gap-2 px-4 py-2 bg-[#0f172a] border border-[#334155] rounded-lg text-slate-300 hover:text-white hover:border-orange-500 hover:shadow-[0_0_10px_rgba(249,115,22,0.2)] transition-all cursor-default"
+                    >
+                      <i class="fa-brands fa-html5 text-orange-500"></i>
+                      <span class="font-semibold text-sm">HTML5</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
+
+
+        <div class="grid md:grid-cols-2 gap-12 mb-20 pb-10 border-b border-[#334155]" data-aos="fade-up">
+    
+    <div>
+        <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-6 flex items-center gap-2">
+            <i class="fa-solid fa-clock-rotate-left text-slate-500"></i> Latest Changelog
+        </h3>
+        <div class="space-y-0 border-l border-[#334155] ml-2">
+            
+            <div class="relative pl-6 pb-6">
+                <div class="absolute -left-1.5 top-1 w-3 h-3 bg-[#00d2ff] rounded-full border-2 border-[#0f172a]"></div>
+                <div class="text-xs text-[#00d2ff] font-mono mb-1">Feb 01, 2026</div>
+                <h4 class="text-white font-medium text-sm">Orbit v0.3 Release</h4>
+                <p class="text-slate-400 text-xs mt-1">Added support for float variables and basic math operations.</p>
+            </div>
+
+            <div class="relative pl-6 pb-6">
+                <div class="absolute -left-1.5 top-1 w-3 h-3 bg-[#334155] rounded-full border-2 border-[#0f172a]"></div>
+                <div class="text-xs text-slate-500 font-mono mb-1">Jan 26, 2026</div>
+                <h4 class="text-slate-300 font-medium text-sm">Sphare ID Integration</h4>
+                <p class="text-slate-500 text-xs mt-1">Updated authentication documentation for new secure handshake.</p>
+            </div>
+
+            <div class="relative pl-6">
+                <div class="absolute -left-1.5 top-1 w-3 h-3 bg-[#334155] rounded-full border-2 border-[#0f172a]"></div>
+                <div class="text-xs text-slate-500 font-mono mb-1">Jan 15, 2026</div>
+                <h4 class="text-slate-300 font-medium text-sm">Docs Site Launch</h4>
+                <p class="text-slate-500 text-xs mt-1">Initial release of the Sphare Codex portal.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-[#0b1120] border border-[#334155] rounded-xl p-6">
+        <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Developer Resources</h3>
+        <ul class="space-y-3">
+            <li>
+                <a href="#" class="flex items-center justify-between text-sm text-slate-400 hover:text-[#00d2ff] hover:bg-[#1e293b] p-2 rounded transition-all group">
+                    <span><i class="fa-brands fa-github mr-2"></i> Report an Issue</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-0 group-hover:opacity-100"></i>
+                </a>
+            </li>
+            <li>
+                <a href="#" class="flex items-center justify-between text-sm text-slate-400 hover:text-[#00d2ff] hover:bg-[#1e293b] p-2 rounded transition-all group">
+                    <span><i class="fa-solid fa-code-branch mr-2"></i> Contribution Guidelines</span>
+                    <i class="fa-solid fa-arrow-right text-xs opacity-0 group-hover:opacity-100"></i>
+                </a>
+            </li>
+            <li>
+                <a href="mailto:contact@sphare.lab" class="flex items-center justify-between text-sm text-slate-400 hover:text-[#00d2ff] hover:bg-[#1e293b] p-2 rounded transition-all group">
+                    <span><i class="fa-solid fa-envelope mr-2"></i> Contact Maintainer</span>
+                    <i class="fa-solid fa-envelope text-xs opacity-0 group-hover:opacity-100"></i>
+                </a>
+            </li>
+        </ul>
+        
+        <div class="mt-6 pt-4 border-t border-[#334155]">
+            <p class="text-xs text-slate-500">Need help integrating?</p>
+            <a href="help-center.html" class="text-xs font-bold text-[#00d2ff] hover:underline">Visit Help Center &rarr;</a>
+        </div>
+    </div>
+
+</div>
+
+        <div class="py-20 relative overflow-hidden" data-aos="fade-up">
+          <div
+            class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-transparent via-[#00d2ff]/50 to-transparent"
+          ></div>
+
+          <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+              <h2 class="text-2xl font-bold text-white mb-2">
+                Development Roadmap
+              </h2>
+              <p class="text-slate-400 text-sm">
+                The trajectory of the Sphare ecosystem.
+              </p>
+            </div>
+
+            <div class="space-y-12">
+              <div
+                class="flex items-center justify-between w-full relative group"
+              >
+                <div
+                  class="w-5/12 text-right pr-8 hidden md:block"
+                  data-aos="fade-right"
+                >
+                  <h3
+                    class="text-xl font-bold text-white group-hover:text-[#00d2ff] transition-colors"
+                  >
+                    Phase 1: Genesis
+                  </h3>
+                  <p class="text-slate-400 text-sm mt-2">
+                    Core compiler architecture and Smail protocol definition.
+                    Establishing the base logic.
+                  </p>
+                </div>
+
+                <div
+                  class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#020617] border-2 border-[#00d2ff] rounded-full z-10 shadow-[0_0_15px_#00d2ff]"
+                ></div>
+
+                <div class="w-full md:w-5/12 pl-8 md:pl-8" data-aos="fade-left">
+                  <div class="block md:hidden mb-2">
+                    <h3 class="text-xl font-bold text-white text-[#00d2ff]">
+                      Phase 1: Genesis
+                    </h3>
+                  </div>
+                  <span
+                    class="inline-block px-3 py-1 bg-green-500/10 text-green-400 text-xs font-mono rounded border border-green-500/20 mb-2"
+                    >COMPLETED</span
+                  >
+                  <p class="text-slate-400 text-sm md:hidden">
+                    Core compiler architecture and Smail protocol definition.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="flex items-center justify-between w-full relative group"
+              >
+                <div
+                  class="w-5/12 text-right pr-8 hidden md:block"
+                  data-aos="fade-right"
+                >
+                  <span
+                    class="inline-block px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded border border-blue-500/20 mb-2"
+                    >IN PROGRESS</span
+                  >
+                  <p class="text-slate-400 text-sm md:hidden">
+                    Sphare Air computer vision integration and Orbit V0.3 syntax
+                    parser.
+                  </p>
+                </div>
+
+                <div
+                  class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#00d2ff] rounded-full z-10 animate-pulse shadow-[0_0_20px_#00d2ff]"
+                ></div>
+
+                <div class="w-full md:w-5/12 pl-8" data-aos="fade-left">
+                  <h3
+                    class="text-xl font-bold text-white group-hover:text-[#00d2ff] transition-colors"
+                  >
+                    Phase 2: Integration
+                  </h3>
+                  <p class="text-slate-400 text-sm mt-2">
+                    Sphare Air computer vision integration and Orbit V0.3 syntax
+                    parser.
+                  </p>
+                  <div class="block md:hidden mt-2">
+                    <span
+                      class="inline-block px-3 py-1 bg-blue-500/10 text-blue-400 text-xs font-mono rounded border border-blue-500/20"
+                      >IN PROGRESS</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="flex items-center justify-between w-full relative group"
+              >
+                <div
+                  class="w-5/12 text-right pr-8 hidden md:block"
+                  data-aos="fade-right"
+                >
+                  <h3
+                    class="text-xl font-bold text-white group-hover:text-purple-400 transition-colors"
+                  >
+                    Phase 3: Neural Link
+                  </h3>
+                  <p class="text-slate-400 text-sm mt-2">
+                    AI-driven code optimization and decentralized cloud storage
+                    nodes (Sphare Drive).
+                  </p>
+                </div>
+
+                <div
+                  class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#020617] border-2 border-slate-600 rounded-full z-10"
+                ></div>
+
+                <div class="w-full md:w-5/12 pl-8" data-aos="fade-left">
+                  <div class="block md:hidden mb-2">
+                    <h3 class="text-xl font-bold text-white">
+                      Phase 3: Neural Link
+                    </h3>
+                  </div>
+                  <span
+                    class="inline-block px-3 py-1 bg-slate-700/30 text-slate-400 text-xs font-mono rounded border border-slate-600 mb-2"
+                    >PLANNED (2026 Q4)</span
+                  >
+                  <p class="text-slate-400 text-sm md:hidden">
+                    AI-driven code optimization and decentralized cloud storage
+                    nodes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <style>
+          /* Connection Line Pipe */
+          .flow-pipe {
+            position: relative;
+            height: 4px;
+            background: rgba(51, 65, 85, 0.5); /* slate-700 opacity 50% */
+            border-radius: 4px;
+            overflow: hidden;
+          }
+
+          /* Moving Data Packet Animation */
+          .data-packet {
+            position: absolute;
+            top: 0;
+            left: -20%;
+            width: 20%;
+            height: 100%;
+            background: linear-gradient(
+              90deg,
+              transparent,
+              #00d2ff,
+              transparent
+            );
+            filter: blur(2px);
+            animation: flowAnimation 2.5s infinite linear;
+          }
+
+          /* Animation Keyframes */
+          @keyframes flowAnimation {
+            0% {
+              left: -20%;
+              opacity: 0;
+            }
+            10% {
+              opacity: 1;
+            }
+            90% {
+              opacity: 1;
+            }
+            100% {
+              left: 100%;
+              opacity: 0;
+            }
+          }
+
+          /* Delays for multiple packets to create a sequence */
+          .packet-2 {
+            animation-delay: 1.2s;
+          }
+        </style>
+
+        <div class="py-24 relative overflow-hidden" data-aos="fade-up">
+          <div
+            class="absolute inset-0 bg-[url('https://i.imgur.com/8Yh2lS3.png')] bg-center opacity-5"
+          ></div>
+
+          <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+              <h2 class="text-3xl font-bold text-white mb-4">
+                Live Data Flow Architecture
+              </h2>
+              <p class="text-slate-400 max-w-xl mx-auto">
+                Visualizing the real-time processing pipeline from input to
+                encrypted storage across the Sphare Ecosystem.
+              </p>
+            </div>
+
+            <div
+              class="flex flex-col md:flex-row items-center justify-between gap-8"
+            >
+              <div
+                class="relative group w-full md:w-1/3"
+                data-aos="zoom-in"
+                data-aos-delay="100"
+              >
+                <div
+                  class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"
+                ></div>
+                <div
+                  class="relative bg-[#0b1120] border border-[#334155] p-6 rounded-xl text-center"
+                >
+                  <div
+                    class="w-16 h-16 mx-auto bg-blue-900/30 rounded-full flex items-center justify-center text-blue-400 mb-4"
+                  >
+                    <i class="fa-solid fa-hand text-2xl"></i>
+                  </div>
+                  <h3 class="text-white font-bold text-xl mb-2">
+                    Reality Input
+                  </h3>
+                  <p class="text-slate-400 text-sm font-mono mb-4">
+                    Source: Sphare Air Cam
+                  </p>
+                  <div class="text-xs text-slate-500 bg-[#1e293b] py-1 rounded">
+                    Status:
+                    <span class="text-green-400 animate-pulse">CAPTURING</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-full md:w-1/4 flex flex-col items-center justify-center py-4 md:py-0 relative"
+              >
+                <div class="flow-pipe w-full hidden md:block">
+                  <div class="data-packet"></div>
+                  <div class="data-packet packet-2"></div>
+                </div>
+                <i
+                  class="fa-solid fa-arrow-down md:hidden text-slate-600 text-2xl animate-bounce"
+                ></i>
+
+                <p
+                  class="text-xs text-[#00d2ff] font-mono mt-2 md:absolute md:-bottom-6"
+                >
+                  Raw Gesture Data stream
+                </p>
+              </div>
+
+              <div
+                class="relative group w-full md:w-1/3"
+                data-aos="zoom-in"
+                data-aos-delay="300"
+              >
+                <div
+                  class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-pink-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"
+                ></div>
+                <div
+                  class="relative bg-[#0b1120] border border-[#334155] p-6 rounded-xl text-center"
+                >
+                  <div
+                    class="w-16 h-16 mx-auto bg-purple-900/30 rounded-full flex items-center justify-center text-purple-400 mb-4"
+                  >
+                    <i
+                      class="fa-solid fa-microchip text-2xl fa-spin [animation-duration:5s]"
+                    ></i>
+                  </div>
+                  <h3 class="text-white font-bold text-xl mb-2">Orbit Core</h3>
+                  <p class="text-slate-400 text-sm font-mono mb-4">
+                    Process: Interpretation Engine
+                  </p>
+                  <div class="text-xs text-slate-500 bg-[#1e293b] py-1 rounded">
+                    Status: <span class="text-yellow-400">COMPILING</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="w-full md:w-1/4 flex flex-col items-center justify-center py-4 md:py-0 relative"
+              >
+                <div class="flow-pipe w-full hidden md:block">
+                  <div class="data-packet"></div>
+                  <div class="data-packet packet-2"></div>
+                </div>
+                <i
+                  class="fa-solid fa-arrow-down md:hidden text-slate-600 text-2xl animate-bounce"
+                ></i>
+
+                <p
+                  class="text-xs text-purple-400 font-mono mt-2 md:absolute md:-bottom-6"
+                >
+                  Encrypted Command Packets
+                </p>
+              </div>
+
+              <div
+                class="relative group w-full md:w-1/3"
+                data-aos="zoom-in"
+                data-aos-delay="500"
+              >
+                <div
+                  class="absolute -inset-1 bg-gradient-to-r from-green-600 to-emerald-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"
+                ></div>
+                <div
+                  class="relative bg-[#0b1120] border border-[#334155] p-6 rounded-xl text-center"
+                >
+                  <div
+                    class="w-16 h-16 mx-auto bg-green-900/30 rounded-full flex items-center justify-center text-green-400 mb-4"
+                  >
+                    <i class="fa-solid fa-server text-2xl"></i>
+                  </div>
+                  <h3 class="text-white font-bold text-xl mb-2">
+                    Smail Network
+                  </h3>
+                  <p class="text-slate-400 text-sm font-mono mb-4">
+                    Dest: Decentralized Node
+                  </p>
+                  <div class="text-xs text-slate-500 bg-[#1e293b] py-1 rounded">
+                    Status: <span class="text-blue-400">STORED SECURELY</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="py-16 px-6" data-aos="zoom-in">
+          <div
+            class="max-w-5xl mx-auto relative rounded-2xl overflow-hidden bg-gradient-to-r from-[#0b1120] to-[#1e293b] border border-[#334155] p-10 md:p-16 text-center"
+          >
+            <div
+              class="absolute top-0 right-0 w-64 h-64 bg-[#00d2ff]/10 blur-[80px] rounded-full pointer-events-none"
+            ></div>
+            <div
+              class="absolute bottom-0 left-0 w-64 h-64 bg-purple-500/10 blur-[80px] rounded-full pointer-events-none"
+            ></div>
+
+            <div class="relative z-10">
+              <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+                Ready to Initialize?
+              </h2>
+              <p class="text-slate-400 max-w-xl mx-auto mb-8 text-lg">
+                Join the research. Access the source code, contribute to the
+                compiler, or deploy your own nodes.
+              </p>
+
+              <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a
+                  href="https://github.com/coodig"
+                  target="_blank"
+                  class="flex items-center justify-center gap-2 px-8 py-3 bg-[#00d2ff] hover:bg-[#3a7bd5] text-[#020617] font-bold rounded-xl transition-all shadow-[0_0_20px_rgba(0,210,255,0.3)] hover:shadow-[0_0_30px_rgba(0,210,255,0.5)]"
+                >
+                  <i class="fa-brands fa-github text-lg"></i> Access Repository
+                </a>
+                <a
+                  href="contact.html"
+                  class="flex items-center justify-center gap-2 px-8 py-3 bg-[#0f172a] hover:bg-[#1e293b] text-white border border-[#334155] font-medium rounded-xl transition-all"
+                >
+                  <i class="fa-solid fa-paper-plane"></i> Contact Lead
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div id="footer"></div>
       </main>
     </div>

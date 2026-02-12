@@ -16,7 +16,6 @@ async function initApp() {
 
     loadDashboardStats();
 
-    // setupSearch();
     await loadSidebarMenu();
     console.log("Menu Loaded");
 
@@ -117,8 +116,14 @@ async function loadSidebarMenu() {
     const currentProject = urlParams.get("project");
 
     let finalData = data;
+    let menuHeader = "";
 
     if (currentProject) {
+      const activeProject = data.find(
+        (item) => item.title.toLowerCase() === currentProject.toUpperCase()
+      );
+      if(currentProject)
+
       finalData = data.filter(
         (item) =>
           item.title.toLowerCase() === currentProject.toLowerCase() ||
@@ -146,7 +151,6 @@ function createMenuHTML(items) {
   let html = '<ul class="tree-menu pl-2">';
 
   items.forEach((item) => {
-    // if (item.type === "directory") {
     if (item.type === "folder") {
       html += `
             <li class="folder-item mb-1">
@@ -160,10 +164,7 @@ function createMenuHTML(items) {
                     ${createMenuHTML(item.children)}
                     </div>
                     </li>`;
-      // <i class="fa-solid fa-chevron-down text-[10px] ml-auto opacity-50"></i>
     } else {
-      // <div class="folder-content hidden ml-2 border-l border-sphare-border">
-
       const root = window.rootPath || "";
       const linkHref = `${root}docs.html?file=${item.path}`;
 
@@ -202,10 +203,7 @@ async function loadContentFromURL() {
   `;
 
   try {
-    // const fetchPath = "../"+filePath;
-
     const response = await fetch(filePath);
-    // const response = await fetch(fetchPath);
     if (!response.ok) throw new Error("file not found");
     const markdownText = await response.text();
     contentViewer.innerHTML = marked.parse(markdownText);
@@ -219,56 +217,6 @@ async function loadContentFromURL() {
         </div>`;
   }
 }
-
-// function updateBreadcrumbs(project, path) {
-//   const container = document.getElementById("breadcrumb-container");
-//   if (!container) return;
-
-//   const parts = path.split("/");
-
-//   let folderName = "PROJECTS";
-
-//   if (parts.length >= 2) {
-//     folderName = parts[1];
-//   }
-
-//   const cleanProject = folderName.replace(/-/g, " ").toUpperCase();
-
-//   // const cleanProject = project
-//   //   ? project.replace(/-/g, " ").toUpperCase()
-//   //   : "PROJECTS";
-
-//   const fileName = path.split("/").pop().replace(".md", "");
-
-//   const html = `
-//         <ol class="inline-flex items-center space-x-1 md:space-x-3">
-//             <li class="inline-flex items-center">
-//                 <a href="projects.html" class="inline-flex items-center text-sm font-medium text-slate-400 hover:text-[#00d2ff] transition-colors">
-//                     <i class="fa-solid fa-folder-tree mr-2"></i>
-//                     Directory
-//                 </a>
-//             </li>
-//             <li>
-//                 <div class="flex items-center">
-//                     <i class="fa-solid fa-chevron-right text-slate-600 text-xs mx-2"></i>
-//                     <a href="#" class="text-sm font-medium text-slate-300 hover:text-white">
-//                         ${cleanProject}
-//                     </a>
-//                 </div>
-//             </li>
-//             <li aria-current="page">
-//                 <div class="flex items-center">
-//                     <i class="fa-solid fa-chevron-right text-slate-600 text-xs mx-2"></i>
-//                     <span class="text-sm font-bold text-[#00d2ff] bg-[#00d2ff]/10 px-2 py-0.5 rounded border border-[#00d2ff]/20">
-//                         ${fileName}
-//                     </span>
-//                 </div>
-//             </li>
-//         </ol>
-//     `;
-
-//   container.innerHTML = html;
-// }
 
 function updateBreadcrumbs(project, path) {
   const container = document.getElementById("breadcrumb-container");
@@ -341,7 +289,6 @@ function highlightActiveLink(path) {
       parentFolder.classList.remove("hidden");
       parentFolder = parentFolder.parentElement.closest(".folder-content");
     }
-    // if (parentFolder) parentFolder.classList.remove("hidden");
   }
 }
 
@@ -424,12 +371,7 @@ function countTotalProjects(items) {
   let count = 0;
 
   items.forEach((item) => {
-    if (item.type === "folder")
-      // {
-      count++;
-    // } else if (item.children) {
-    //   count += countTotalFiles(item.children);
-    // }
+    if (item.type === "folder") count++;
   });
   return count;
 }
