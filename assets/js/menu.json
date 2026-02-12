@@ -1,8 +1,8 @@
 [
     {
-        "title": "README.md",
+        "title": "Introduction.md",
         "type": "file",
-        "path": "sphare-research-lab/README.md"
+        "path": "sphare-research-lab/Introduction.md"
     },
     {
         "title": "compiler",
@@ -212,6 +212,68 @@
                 "title": "05_Framework_Guides.md",
                 "type": "file",
                 "path": "sphare-research-lab/sphare-icons/05_Framework_Guides.md"
+            }
+        ]
+    },
+    {
+        "title": "sphare-id",
+        "type": "folder",
+        "children": [
+            {
+                "title": "00.overview.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-id/00.overview.md"
+            },
+            {
+                "title": "01.introduction.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-id/01.introduction.md"
+            },
+            {
+                "title": "02.architecture.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-id/02.architecture.md"
+            },
+            {
+                "title": "03.security.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-id/03.security.md"
+            },
+            {
+                "title": "04.setup.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-id/04.setup.md"
+            }
+        ]
+    },
+    {
+        "title": "sphare-inc",
+        "type": "folder",
+        "children": [
+            {
+                "title": "00.overview.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-inc/00.overview.md"
+            },
+            {
+                "title": "01.introduction.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-inc/01.introduction.md"
+            },
+            {
+                "title": "02.ecosystem.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-inc/02.ecosystem.md"
+            },
+            {
+                "title": "03.ui_ux_guidelines.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-inc/03.ui_ux_guidelines.md"
+            },
+            {
+                "title": "04.roadmap.md",
+                "type": "file",
+                "path": "sphare-research-lab/sphare-inc/04.roadmap.md"
             }
         ]
     }
