@@ -121,7 +121,7 @@ python -m http.server 8000
 ```
 ### 🔮 Future Roadmap (Phase 2)
 
-- [ ] Smart Search: Implement full-text search across all markdown files.
+- [x] Smart Search: Implement full-text search across all markdown files.
 
 - [ ] Real-time Analytics: Replace dummy counters with real API metrics.
 
