@@ -5,6 +5,29 @@
         "path": "sphare-research-lab/Introduction.md"
     },
     {
+        "title": "article",
+        "type": "folder",
+        "children": [
+            {
+                "title": "help-center",
+                "type": "folder",
+                "children": [
+                    {
+                        "title": "imsphare",
+                        "type": "folder",
+                        "children": [
+                            {
+                                "title": "how-to-generate-a-github-personal-access-token.md",
+                                "type": "file",
+                                "path": "sphare-research-lab/article/help-center/imsphare/how-to-generate-a-github-personal-access-token.md"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "title": "compiler",
         "type": "folder",
         "children": [
@@ -12,6 +35,117 @@
                 "title": "roadmap.md",
                 "type": "file",
                 "path": "sphare-research-lab/compiler/roadmap.md"
+            }
+        ]
+    },
+    {
+        "title": "imsphare",
+        "type": "folder",
+        "children": [
+            {
+                "title": "00_overview.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/00_overview.md"
+            },
+            {
+                "title": "01_introduction.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/01_introduction.md"
+            },
+            {
+                "title": "02_architecture.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/02_architecture.md"
+            },
+            {
+                "title": "03_features.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/03_features.md"
+            },
+            {
+                "title": "04_installation.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/04_installation.md"
+            },
+            {
+                "title": "05_deployment.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/05_deployment.md"
+            },
+            {
+                "title": "06_api_reference.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/06_api_reference.md"
+            },
+            {
+                "title": "07_roadmap.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/07_roadmap.md"
+            },
+            {
+                "title": "08_contribution.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/08_contribution.md"
+            },
+            {
+                "title": "09_legal.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/09_legal.md"
+            },
+            {
+                "title": "10_troubleshooting.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/10_troubleshooting.md"
+            },
+            {
+                "title": "11_changelog.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/11_changelog.md"
+            },
+            {
+                "title": "12_brand_assets.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/12_brand_assets.md"
+            },
+            {
+                "title": "13_profile_optimization.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/13_profile_optimization.md"
+            },
+            {
+                "title": "14_glossary.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/14_glossary.md"
+            },
+            {
+                "title": "15_security.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/15_security.md"
+            },
+            {
+                "title": "16_performance.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/16_performance.md"
+            },
+            {
+                "title": "17_community.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/17_community.md"
+            },
+            {
+                "title": "18_tutorials.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/18_tutorials.md"
+            },
+            {
+                "title": "19_credits.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/19_credits.md"
+            },
+            {
+                "title": "20_license.md",
+                "type": "file",
+                "path": "sphare-research-lab/imsphare/20_license.md"
             }
         ]
     },

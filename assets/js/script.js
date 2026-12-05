@@ -436,4 +436,8 @@ function addClickListeners() {
   });
 }
 
+async function downloadPdf(params) {
+  
+}
+
 document.addEventListener("DOMContentLoaded", initApp);
